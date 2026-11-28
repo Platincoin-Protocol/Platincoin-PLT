@@ -1,9 +1,9 @@
 # Platincoin ($PLT) — Official Core Repository & Portal
 
-[![Official Portal](https://shields.io)](https://platincoin-plt.org)
-[![BscScan Verified](https://shields.io)](https://bscscan.com/token/0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8)
-[![Liquidity Locked](https://shields.io)](https://www.pinksale.finance/pinklock/bsc/record/2113264)
-[![Tax](https://shields.io)](https://bscscan.com/address/0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8#code)
+[![Official Portal](https://img.shields.io/badge/Portal-platincoin--plt.org-00ffcc?style=flat-square)](https://platincoin-plt.org)
+[![BscScan Verified](https://img.shields.io/badge/BscScan-Verified%20Contract-f0b90b?style=flat-square)](https://bscscan.com/token/0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8)
+[![Liquidity Locked](https://img.shields.io/badge/PinkLock-%232113264%20(1%20Year)-34d399?style=flat-square)](https://www.pinksale.finance/pinklock/bsc/record/2113264)
+[![Tax](https://img.shields.io/badge/Buy%20%2F%20Sell%20Tax-0%25-38bdf8?style=flat-square)](https://bscscan.com/address/0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8#code)
 
 **Platincoin ($PLT)** is a scarce, hard-capped (**11,000,000 PLT**) digital commodity operating on **BNB Smart Chain (BEP-20)** backed by a transparent, on-chain **Dual SHA-256 Proof-of-Work Mining Vault** and **0% buy/sell protocol tax**.
 
