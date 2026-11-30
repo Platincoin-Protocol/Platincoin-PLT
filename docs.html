@@ -336,4 +336,15 @@ document.addEventListener('click', function(){
   }
 })();
 </script>
+<script id="docs-it-fix">
+(function(){
+  function runDocsLang(){
+    var isIt = (localStorage.getItem('plt_lang') === 'it');
+    if (typeof setDocsLang === 'function') setDocsLang(isIt ? 'it' : 'en');
+  }
+  document.addEventListener('DOMContentLoaded', runDocsLang);
+  window.addEventListener('load', runDocsLang);
+  setTimeout(runDocsLang, 150);
+})();
+</script>
 </body></html>
