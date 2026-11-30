@@ -732,6 +732,7 @@
   <nav style="display:flex;flex-wrap:wrap;gap:10px;">
     <a href="https://geckoterminal.com/bsc/pools/0xa51e99928c39ae656b7cb38006b8a1d220479b2c" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">📈 <span class="lang-en">GeckoTerminal Live Chart ↗</span><span class="lang-it" style="display:none;">Grafico Live GeckoTerminal ↗</span></a>
     <a href="https://pinksale.finance/pinklock/bsc/record/2113264" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">🔒 <span class="lang-en">PinkLock LP Lock (#2113264) ↗</span><span class="lang-it" style="display:none;">Certificato Lock PinkLock (#2113264) ↗</span></a>
+        <a href="https://bscscan.com/address/0x47e81C4b01552Cf774Fa0f5F5929bb41942eD6B6#code" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;" data-en="🏛️ Mining Vault Contract ↗" data-it="🏛️ Contratto Mining Vault ↗">🏛️ Mining Vault Contract ↗</a>
         <a href="https://www.dexview.com/bsc/0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">📊 <span class="lang-en">DEXView Live Chart ↗</span><span class="lang-it" style="display:none;">Grafico Live DEXView ↗</span></a>
     <a href="https://bscscan.com/token/0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">🔍 <span class="lang-en">BscScan Verified Contract ↗</span><span class="lang-it" style="display:none;">Contratto Verificato BscScan ↗</span></a>
   <button type="button" id="plt-add-wallet-btn" style="padding:8px 14px;border-radius:10px;border:1px solid rgba(234,179,8,0.45);background:rgba(234,179,8,0.12);color:#fde047;font-size:12px;font-weight:700;cursor:pointer;">🦊 <span class="lang-en">Add $PLT to Wallet</span><span class="lang-it" style="display:none;">Aggiungi $PLT al Wallet</span></button>
@@ -897,7 +898,16 @@
 <details style="background:#090e1a;border:1px solid rgba(52,211,153,0.22);border-radius:12px;padding:13px 16px;cursor:pointer;"><summary style="font-weight:700;font-size:14px;color:#f8fafc;"><span class="lang-en">6. How do I buy or swap $PLT safely on PancakeSwap V2?</span><span class="lang-it">6. Come posso acquistare o scambiare $PLT in sicurezza su PancakeSwap V2?</span></summary><p style="margin:10px 0 0 0;font-size:13px;color:#94a3b8;line-height:1.6;"><span class="lang-en">Always verify the official BEP-20 contract address 0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8 on BNB Smart Chain, use the direct "Buy $PLT on PancakeSwap" button on this portal, and set slippage to 0.5%–1% (since token tax is 0%).</span><span class="lang-it">Verifica sempre l'indirizzo ufficiale del contratto BEP-20 0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8 su BNB Smart Chain, usa il pulsante diretto "Compra $PLT su PancakeSwap" su questo portale e imposta lo slippage allo 0,5%–1% (dato che la tassa del token è 0%).</span></p></details>
 <details style="background:#090e1a;border:1px solid rgba(52,211,153,0.22);border-radius:12px;padding:13px 16px;cursor:pointer;"><summary style="font-weight:700;font-size:14px;color:#f8fafc;"><span class="lang-en">7. Is Platincoin ($PLT) affiliated with the legacy PLC project?</span><span class="lang-it">7. Platincoin ($PLT) è collegato al vecchio progetto PLC?</span></summary><p style="margin:10px 0 0 0;font-size:13px;color:#94a3b8;line-height:1.6;"><span class="lang-en">No. Platincoin ($PLT) is an independent, newly deployed BEP-20 + Dual SHA-256 protocol on BNB Smart Chain with its own verified smart contract (0xF34c...3ac8), fixed 11M supply, and official portal (platincoin-plt.org).</span><span class="lang-it">No. Platincoin ($PLT) è un protocollo indipendente BEP-20 + Dual SHA-256 su BNB Smart Chain con il proprio smart contract verificato (0xF34c...3ac8), offerta fissa a 11M e portale ufficiale (platincoin-plt.org).</span></p></details>
 </div></div></div>
-  <section id="governance" style="max-width:1100px;margin:48px auto;padding:32px 24px;background:rgba(15,23,42,0.75);border:1px solid rgba(0,255,204,0.22);border-radius:16px;">
+  
+  <div id="mining-vault-card" style="max-width:1100px;margin:12px auto 16px auto;padding:22px 24px;background:rgba(15,23,42,0.82);border:1px solid rgba(0,255,204,0.28);border-radius:14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;">
+    <div>
+      <div data-en="MINING VAULT CONTRACT (89.85% LOCKED)" data-it="CONTRATTO MINING VAULT (89,85% BLOCCATO)" style="color:#00ffcc;font-size:12px;font-weight:700;letter-spacing:0.8px;margin-bottom:6px;">MINING VAULT CONTRACT (89.85% LOCKED)</div>
+      <div style="font-family:monospace;color:#f8fafc;font-size:14px;word-break:break-all;">0x47e81C4b01552Cf774Fa0f5F5929bb41942eD6B6</div>
+      <div data-en="9,883,500 PLT locked on-chain for Dual SHA-256 Proof-of-Work mining rewards." data-it="9.883.500 PLT bloccati on-chain per le ricompense di mining Dual SHA-256 Proof-of-Work." style="color:#94a3b8;font-size:13px;margin:6px 0 12px 0;">9,883,500 PLT locked on-chain for Dual SHA-256 Proof-of-Work mining rewards.</div>
+    </div>
+    <div><a data-en="Verify Mining Vault on BscScan ↗" data-it="Verifica Mining Vault su BscScan ↗" href="https://bscscan.com/address/0x47e81C4b01552Cf774Fa0f5F5929bb41942eD6B6#code" target="_blank" rel="noopener" style="display:inline-block;padding:8px 14px;border-radius:8px;background:rgba(0,255,204,0.12);border:1px solid rgba(0,255,204,0.35);color:#00ffcc;font-size:12.5px;font-weight:700;text-decoration:none;">Verify Mining Vault on BscScan ↗</a></div>
+  </div>
+  <section id="governance" style="max-width:1100px;margin:16px auto 32px auto;padding:32px 24px;background:rgba(15,23,42,0.75);border:1px solid rgba(0,255,204,0.22);border-radius:16px;">
     <h2 data-en="CORE CONTRIBUTORS &amp; DECENTRALIZED GOVERNANCE" data-it="CONTRIBUTORI PRINCIPALI E GOVERNANCE DECENTRALIZZATA" style="color:#00ffcc;font-size:21px;letter-spacing:1px;margin:0 0 10px 0;text-align:center;">CORE CONTRIBUTORS &amp; DECENTRALIZED GOVERNANCE</h2>
     <p data-en="Platincoin ($PLT) is an open-source, community-driven Proof-of-Work protocol maintained by pseudonymous core developers with zero pre-sale, zero team token allocation, and full on-chain contract verification." data-it="Platincoin ($PLT) è un protocollo Proof-of-Work open-source guidato dalla community e mantenuto da sviluppatori principali pseudonimi, senza prevendita, senza allocazione di token per il team e con verifica completa on-chain." style="color:#cbd5e1;font-size:14px;text-align:center;max-width:780px;margin:0 auto 28px auto;line-height:1.6;">Platincoin ($PLT) is an open-source, community-driven Proof-of-Work protocol maintained by pseudonymous core developers with zero pre-sale, zero team token allocation, and full on-chain contract verification.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;">
@@ -1598,7 +1608,7 @@ window.addEventListener('load', () => {
 (function(){
   function applyGovLang(lang){
     var isIt = (lang || document.documentElement.lang || '').toLowerCase().indexOf('it') === 0;
-    document.querySelectorAll('#governance [data-it]').forEach(function(el){
+    document.querySelectorAll('#governance [data-it], #mining-vault-card [data-it], a[data-it]').forEach(function(el){
       el.textContent = isIt ? el.getAttribute('data-it') : el.getAttribute('data-en');
     });
   }
@@ -1631,6 +1641,30 @@ document.addEventListener('click', function(){
     });
   }
 })();
+</script>
+<script>
+window.addEventListener('DOMContentLoaded', function(){
+  var d = document.getElementById('plt-lang-drop');
+  if (d && !d.querySelector('[data-de-opt]')) {
+    if (false) {
+      d.querySelectorAll('button').forEach(function(x){
+        x.style.background = 'transparent';
+        x.style.color = '#f8fafc';
+        var s = x.querySelector('span:last-child');
+        if (s && s.textContent.indexOf('✓') !== -1) s.textContent = '';
+      });
+      var lbl = document.getElementById('plt-lang-label');
+      if (lbl) lbl.textContent = 'DEU';
+    }
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-de-opt', '1');
+    b.style.cssText = 'display:flex;justify-content:space-between;align-items:center;width:100%;padding:10px 12px;background:transparent;border:none;border-radius:8px;color:#f8fafc;font-size:13px;font-weight:700;cursor:pointer;margin-top:4px;text-align:left;';
+    b.innerHTML = '<span>🇩🇪 DEUTSCH (DEU)</span><span></span>';
+    b.onclick = function(){ location.href = 'index-de.html'; };
+    d.appendChild(b);
+  }
+});
 </script>
 </body>
 </html><script src="gt-live.js"></script>

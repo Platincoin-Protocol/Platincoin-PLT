@@ -720,6 +720,7 @@
   <nav style="display:flex;flex-wrap:wrap;gap:10px;">
     <a href="https://geckoterminal.com/bsc/pools/0xa51e99928c39ae656b7cb38006b8a1d220479b2c" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">📈 <span class="lang-en">GeckoTerminal Live Chart ↗</span><span class="lang-it" style="display:none;">Grafico Live GeckoTerminal ↗</span></a>
     <a href="https://pinksale.finance/pinklock/bsc/record/2113264" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">🔒 <span class="lang-en">PinkLock LP Lock (#2113264) ↗</span><span class="lang-it" style="display:none;">Certificato Lock PinkLock (#2113264) ↗</span></a>
+        <a href="https://bscscan.com/address/0x47e81C4b01552Cf774Fa0f5F5929bb41942eD6B6#code" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">🏛️ Mining Vault Vertrag ↗</a>
         <a href="https://www.dexview.com/bsc/0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8" target="_blank" rel="noopener" class="lang-en" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">📊 DEXView Live-Chart ↗</a>
     <a href="https://bscscan.com/token/0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8" target="_blank" rel="noopener" style="padding:8px 14px;border-radius:10px;background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:12px;font-weight:600;text-decoration:none;">🔍 <span class="lang-en">BscScan Verified Contract ↗</span><span class="lang-it" style="display:none;">Contratto Verificato BscScan ↗</span></a>
   <button type="button" id="plt-add-wallet-btn" style="padding:8px 14px;border-radius:10px;border:1px solid rgba(234,179,8,0.45);background:rgba(234,179,8,0.12);color:#fde047;font-size:12px;font-weight:700;cursor:pointer;">🦊 <span class="lang-en">$PLT zur Wallet Hinzufügen</span><span class="lang-it" style="display:none;">Aggiungi $PLT al Wallet</span></button>
@@ -887,7 +888,16 @@
 </div></div></div>
 
 
-  <section id="governance" style="max-width:1100px;margin:48px auto;padding:32px 24px;background:rgba(15,23,42,0.75);border:1px solid rgba(0,255,204,0.22);border-radius:16px;">
+  
+  <div id="mining-vault-card" style="max-width:1100px;margin:12px auto 16px auto;padding:22px 24px;background:rgba(15,23,42,0.82);border:1px solid rgba(0,255,204,0.28);border-radius:14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;">
+    <div>
+      <div style="color:#00ffcc;font-size:12px;font-weight:700;letter-spacing:0.8px;margin-bottom:6px;">MINING VAULT VERTRAG (89,85% GESPERRT)</div>
+      <div style="font-family:monospace;color:#f8fafc;font-size:14px;word-break:break-all;">0x47e81C4b01552Cf774Fa0f5F5929bb41942eD6B6</div>
+      <div style="color:#94a3b8;font-size:13px;margin:6px 0 12px 0;">9.883.500 PLT On-Chain für Dual SHA-256 Proof-of-Work Mining-Belohnungen gesperrt.</div>
+    </div>
+    <div><a href="https://bscscan.com/address/0x47e81C4b01552Cf774Fa0f5F5929bb41942eD6B6#code" target="_blank" rel="noopener" style="display:inline-block;padding:8px 14px;border-radius:8px;background:rgba(0,255,204,0.12);border:1px solid rgba(0,255,204,0.35);color:#00ffcc;font-size:12.5px;font-weight:700;text-decoration:none;">Mining Vault auf BscScan prüfen ↗</a></div>
+  </div>
+  <section id="governance" style="max-width:1100px;margin:16px auto 32px auto;padding:32px 24px;background:rgba(15,23,42,0.75);border:1px solid rgba(0,255,204,0.22);border-radius:16px;">
     <h2 style="color:#00ffcc;font-size:21px;letter-spacing:1px;margin:0 0 10px 0;text-align:center;">KERNENTWICKLER &amp; DEZENTRALE GOVERNANCE</h2>
     <p style="color:#cbd5e1;font-size:14px;text-align:center;max-width:780px;margin:0 auto 28px auto;line-height:1.6;">Platincoin ($PLT) ist ein quelloffenes Proof-of-Work-Protokoll, das von pseudonymen Kernentwicklern ohne Vorverkauf, ohne Team-Token-Zuteilung und mit vollständiger On-Chain-Verifizierung gepflegt wird.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;">
@@ -1805,6 +1815,30 @@ document.addEventListener('click', function(){
     });
   }
 })();
+</script>
+<script>
+window.addEventListener('DOMContentLoaded', function(){
+  var d = document.getElementById('plt-lang-drop');
+  if (d && !d.querySelector('[data-de-opt]')) {
+    if (true) {
+      d.querySelectorAll('button').forEach(function(x){
+        x.style.background = 'transparent';
+        x.style.color = '#f8fafc';
+        var s = x.querySelector('span:last-child');
+        if (s && s.textContent.indexOf('✓') !== -1) s.textContent = '';
+      });
+      var lbl = document.getElementById('plt-lang-label');
+      if (lbl) lbl.textContent = 'DEU';
+    }
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-de-opt', '1');
+    b.style.cssText = 'display:flex;justify-content:space-between;align-items:center;width:100%;padding:10px 12px;background:rgba(52,211,153,0.2);border:none;border-radius:8px;color:#34d399;font-size:13px;font-weight:700;cursor:pointer;margin-top:4px;text-align:left;';
+    b.innerHTML = '<span>🇩🇪 DEUTSCH (DEU)</span><span>✓</span>';
+    b.onclick = function(){ location.href = 'index-de.html'; };
+    d.appendChild(b);
+  }
+});
 </script>
 </body>
 </html><script src="gt-live.js"></script>
