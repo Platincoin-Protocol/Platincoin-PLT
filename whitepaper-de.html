@@ -67,5 +67,67 @@ document.addEventListener('click', function(){
   }
 })();
 </script>
+<script id="plt-unified-5lang-final">
+(function(){
+  function runUnifiedLang(){
+    var path = location.pathname.split('/').pop() || 'index.html';
+    var base = path.replace(/-(es|fr|de)\.html$/, '').replace(/\.html$/, '') || 'index';
+    var cur = 'en';
+    if (path.indexOf('-de.html') !== -1) cur = 'de';
+    else if (path.indexOf('-fr.html') !== -1) cur = 'fr';
+    else if (path.indexOf('-es.html') !== -1) cur = 'es';
+    else if (localStorage.getItem('plt_lang') === 'it') cur = 'it';
+
+    if (cur === 'es' || cur === 'fr' || cur === 'de') {
+      localStorage.setItem('plt_lang', 'en');
+    } else {
+      if (typeof switchLang === 'function') try { switchLang(cur); } catch(e){}
+      if (typeof setDocsLang === 'function') try { setDocsLang(cur); } catch(e){}
+      if (typeof setContactLang === 'function') try { setContactLang(cur); } catch(e){}
+      if (typeof setL === 'function') try { setL(cur); } catch(e){}
+      if (typeof setWpLang === 'function') try { setWpLang(cur); } catch(e){}
+    }
+
+    var labels = { en: 'ENG ▾', it: 'ITA ▾', es: 'ESP ▾', fr: 'FRA ▾', de: 'DEU ▾' };
+    var langs = [
+      { code: 'en', text: '🇬🇧 ENGLISH (ENG)', href: base + '.html', ls: 'en' },
+      { code: 'it', text: '🇮🇹 ITALIANO (ITA)', href: base + '.html', ls: 'it' },
+      { code: 'es', text: '🇪🇸 ESPAÑOL (ESP)', href: base + '-es.html', ls: 'en' },
+      { code: 'fr', text: '🇫🇷 FRANÇAIS (FRA)', href: base + '-fr.html', ls: 'en' },
+      { code: 'de', text: '🇩🇪 DEUTSCH (DEU)', href: base + '-de.html', ls: 'en' }
+    ];
+
+    var lbl = document.getElementById('plt-lang-label') || document.getElementById('wp-lang-label');
+    if (lbl) lbl.textContent = labels[cur];
+
+    var drop = document.getElementById('plt-lang-drop') || document.getElementById('wp-lang-drop');
+    if (drop) {
+      drop.innerHTML = '';
+      langs.forEach(function(item, idx){
+        var b = document.createElement('button');
+        b.type = 'button';
+        var act = (item.code === cur);
+        if (act) b.className = 'plt-opt-active';
+        b.style.cssText = 'display:flex;justify-content:space-between;align-items:center;width:100%;padding:10px 12px;background:' + (act ? 'rgba(52,211,153,0.2)' : 'transparent') + ';border:none;border-radius:8px;color:' + (act ? '#34d399' : '#f8fafc') + ';font-size:13px;font-weight:700;cursor:pointer;text-align:left;' + (idx > 0 ? 'margin-top:4px;' : '');
+        b.innerHTML = '<span>' + item.text + '</span><span>' + (act ? '✓' : '') + '</span>';
+        b.onclick = function(e){
+          e.stopPropagation();
+          localStorage.setItem('plt_lang', item.ls);
+          if (path === item.href) {
+            location.reload();
+          } else {
+            location.href = item.href;
+          }
+        };
+        drop.appendChild(b);
+      });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', runUnifiedLang);
+  window.addEventListener('load', runUnifiedLang);
+  setTimeout(runUnifiedLang, 200);
+})();
+</script>
 </body>
 </html>
