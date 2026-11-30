@@ -341,7 +341,7 @@
     <div class="container">
         <div class="header-nav">
             <div class="lang-switch" style="position:relative;display:inline-block;z-index:1100;">
-  <button type="button" id="lang-dd-btn" onclick="const m=document.getElementById('lang-dd-menu');m.style.display=m.style.display==='block'?'none':'block';" style="display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:10px;background:rgba(15,23,42,0.92);border:1px solid rgba(52,211,153,0.4);color:#f8fafc;font-size:12.5px;font-weight:700;cursor:pointer;">🌐 <span id="lang-dd-cur">ENG</span> ▾</button>
+  <button type="button" id="lang-dd-btn" onclick="location.href='index-de.html';" style="display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:10px;background:rgba(15,23,42,0.92);border:1px solid rgba(52,211,153,0.4);color:#f8fafc;font-size:12.5px;font-weight:700;cursor:pointer;">🌐 <span id="lang-dd-cur">ENG</span> ▾</button>
   <div id="lang-dd-menu" style="display:none;position:absolute;right:0;top:38px;min-width:155px;background:#111827;border:1px solid rgba(52,211,153,0.4);border-radius:12px;padding:5px;box-shadow:0 14px 30px rgba(0,0,0,0.75);text-align:left;">
     <button type="button" id="btn-en" onclick="switchLang('en');document.getElementById('lang-dd-cur').textContent='ENG';document.getElementById('lang-dd-menu').style.display='none';" style="width:100%;text-align:left;background:transparent;border:none;color:#e2e8f0;padding:8px 10px;border-radius:8px;font-size:12.5px;font-weight:600;cursor:pointer;">🇬🇧 English (ENG)</button>
     <button type="button" id="btn-it" onclick="switchLang('it');document.getElementById('lang-dd-cur').textContent='ITA';document.getElementById('lang-dd-menu').style.display='none';" style="width:100%;text-align:left;background:transparent;border:none;color:#e2e8f0;padding:8px 10px;border-radius:8px;font-size:12.5px;font-weight:600;cursor:pointer;border-top:1px solid rgba(52,211,153,0.15);">🇮🇹 Italiano (ITA)</button>
@@ -405,7 +405,7 @@
     </div>
     <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-bottom: 12px;">
         <code id="contractAddrText" style="background: #161b22; padding: 8px 14px; border-radius: 6px; border: 1px solid #30363d; color: #e6edf3; font-size: 13px; word-break: break-all;">0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8</code>
-        <button onclick="navigator.clipboard.writeText('0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8'); this.innerText='Copied ✓'; setTimeout(()=>this.innerText='Kopieren', 2000);" style="background: #238636; color: white; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 12px;">Kopieren</button>
+        <button onclick="navigator.clipboard.writeText('0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8'); this.innerText='Copied '; setTimeout(()=>this.innerText='Kopieren', 2000);" style="background: #238636; color: white; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 12px;">Kopieren</button>
         <a href="https://bscscan.com/token/0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8" target="_blank" style="background: #1f6feb; color: white; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-weight: bold; font-size: 12px;">BscScan ↗</a>
         <a href="https://geckoterminal.com/bsc/pools/0xa51e99928c39ae656b7cb38006b8a1d220479b2c" target="_blank" style="background: #21262d; color: #00ffcc; border: 1px solid #30363d; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-weight: bold; font-size: 12px;">Live Chart (GeckoTerminal) ↗</a>
                 <a href="https://discord.gg/nzSD7asHbE" target="_blank" style="background:#5865F2;color:white;text-decoration:none;padding:8px 14px;border-radius:6px;font-weight:bold;font-size:12px;">Discord Beitreten</a>
@@ -414,9 +414,9 @@
 
     </div>
     <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; font-size: 12px; color: #8b949e;">
-        <span style="background: rgba(35,134,54,0.15); color: #3fb950; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(63,185,80,0.3);">✓ 0 % Kauf-/Verkaufssteuer</span>
-        <span style="background: rgba(35,134,54,0.15); color: #3fb950; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(63,185,80,0.3);">✓ Festes 11M Angebot</span>
-        <span style="background: rgba(0,255,204,0.1); color: #00ffcc; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(0,255,204,0.3);">✓ 1:1 PoW-Gedeckt</span>
+        <span style="background: rgba(35,134,54,0.15); color: #3fb950; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(63,185,80,0.3);"> 0 % Kauf-/Verkaufssteuer</span>
+        <span style="background: rgba(35,134,54,0.15); color: #3fb950; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(63,185,80,0.3);"> Festes 11M Angebot</span>
+        <span style="background: rgba(0,255,204,0.1); color: #00ffcc; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(0,255,204,0.3);"> 1:1 PoW-Gedeckt</span>
     </div>
 </div>
 <!-- BOX WAITLIST PRE-LANCIO (NETLIFY FORMS ANTI-SPAM) -->
@@ -626,7 +626,7 @@
                     <div style="display:flex;flex-direction:column;gap:12px;">
   <div style="padding:14px 16px;border-radius:14px;background:rgba(15,23,42,0.88);border:1px solid rgba(52,211,153,0.28);display:flex;justify-content:space-between;align-items:center;gap:10px;">
     <div><strong style="font-size:13.5px;color:#f8fafc;">Smart Contract & 0 % Steuer-Audit</strong><div style="font-size:12px;color:#94a3b8;margin-top:2px;">Open-Source-verifizierter BEP-20-Vertrag auf der BNB Smart Chain</div></div>
-    <span style="padding:4px 10px;border-radius:8px;background:rgba(52,211,153,0.15);color:#34d399;font-size:11px;font-weight:700;white-space:nowrap;">✓ VERIFIED</span>
+    <span style="padding:4px 10px;border-radius:8px;background:rgba(52,211,153,0.15);color:#34d399;font-size:11px;font-weight:700;white-space:nowrap;"> VERIFIED</span>
   </div>
   <div style="padding:14px 16px;border-radius:14px;background:rgba(15,23,42,0.88);border:1px solid rgba(52,211,153,0.28);display:flex;justify-content:space-between;align-items:center;gap:10px;">
     <div><strong style="font-size:13.5px;color:#f8fafc;">1-Jahres-Liquiditätssperre (PinkLock)</strong><div style="font-size:12px;color:#94a3b8;margin-top:2px;">PancakeSwap V2 PLT/USDT LP gesperrt unter ID #2113264</div></div>
@@ -733,7 +733,7 @@
 
 <div id="onchain-audits-section" style="max-width:1520px;width:96%;margin:16px auto;"><div style="background:rgba(15,23,42,0.88);border:1px solid rgba(52,211,153,0.28);border-radius:16px;padding:16px 20px;"><div style="font-size:11px;font-weight:700;color:#34d399;margin-bottom:6px;"><span class="lang-en">🛡️ UNABHÄNGIGER NACHWEIS & TRANSPARENZ</span><span class="lang-it">🛡️ PROVE INDIPENDENTI E TRASPARENZA</span></div><h2 style="font-size:20px;color:#f8fafc;margin:0 0 16px 0;"><span class="lang-en">On-Chain-Verifizierung & Öffentliche Audits</span><span class="lang-it">Verifiche On-Chain e Audit Pubblici</span></h2><div class="plt-mobile-stack" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;">
 <a href="https://www.pinksale.finance/pinklock/bsc/record/2113264" target="_blank" style="padding:15px;border-radius:12px;background:#090e1a;border:1px solid rgba(52,211,153,0.25);text-decoration:none;color:#e2e8f0;display:block;"><div style="font-size:11px;font-weight:700;color:#34d399;margin-bottom:4px;"><span class="lang-en">🔒 LIQUIDITÄTSSPERRE</span><span class="lang-it">🔒 LIQUIDITÀ BLOCCATA</span></div><strong style="font-size:14px;display:block;margin-bottom:4px;"><span class="lang-en">PinkLock #2113264 ↗</span><span class="lang-it">Certificato PinkLock #2113264 ↗</span></strong><span class="lang-en" style="font-size:12px;color:#94a3b8;">100% PancakeSwap V2 PLT/USDT LP locked for 1 year.</span><span class="lang-it" style="font-size:12px;color:#94a3b8;">100% liquidità PancakeSwap V2 bloccata per 1 anno.</span></a>
-<a href="https://honeypot.is/?address=0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8" target="_blank" style="padding:15px;border-radius:12px;background:#090e1a;border:1px solid rgba(52,211,153,0.25);text-decoration:none;color:#e2e8f0;display:block;"><div style="font-size:11px;font-weight:700;color:#34d399;margin-bottom:4px;"><span class="lang-en">✓ HONEYPOT & STEUERN</span><span class="lang-it">✓ VERIFICA HONEYPOT</span></div><strong style="font-size:14px;display:block;margin-bottom:4px;"><span class="lang-en">0% Buy / Sell Tax ↗</span><span class="lang-it">0% Tasse Acquisto / Vendita ↗</span></strong><span class="lang-en" style="font-size:12px;color:#94a3b8;">Verified tradable contract with zero hidden fees.</span><span class="lang-it" style="font-size:12px;color:#94a3b8;">Contratto verificato senza commissioni nascoste.</span></a>
+<a href="https://honeypot.is/?address=0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8" target="_blank" style="padding:15px;border-radius:12px;background:#090e1a;border:1px solid rgba(52,211,153,0.25);text-decoration:none;color:#e2e8f0;display:block;"><div style="font-size:11px;font-weight:700;color:#34d399;margin-bottom:4px;"><span class="lang-en"> HONEYPOT & STEUERN</span><span class="lang-it"> VERIFICA HONEYPOT</span></div><strong style="font-size:14px;display:block;margin-bottom:4px;"><span class="lang-en">0% Buy / Sell Tax ↗</span><span class="lang-it">0% Tasse Acquisto / Vendita ↗</span></strong><span class="lang-en" style="font-size:12px;color:#94a3b8;">Verified tradable contract with zero hidden fees.</span><span class="lang-it" style="font-size:12px;color:#94a3b8;">Contratto verificato senza commissioni nascoste.</span></a>
 <a href="https://bscscan.com/token/0xF34c49593E7a67Ec34CADADb5c34e0b24d1d3ac8#code" target="_blank" style="padding:15px;border-radius:12px;background:#090e1a;border:1px solid rgba(52,211,153,0.25);text-decoration:none;color:#e2e8f0;display:block;"><div style="font-size:11px;font-weight:700;color:#34d399;margin-bottom:4px;"><span class="lang-en">📜 QUELLCODE</span><span class="lang-it">📜 CODICE SORGENTE</span></div><strong style="font-size:14px;display:block;margin-bottom:4px;"><span class="lang-en">BscScan Verified ↗</span><span class="lang-it">Verificato su BscScan ↗</span></strong><span class="lang-en" style="font-size:12px;color:#94a3b8;">OpenZeppelin BEP-20 bytecode matched on-chain.</span><span class="lang-it" style="font-size:12px;color:#94a3b8;">Codice OpenZeppelin BEP-20 verificato on-chain.</span></a>
 <a href="https://github.com/Platincoin-Protocol/Platincoin-PLT" target="_blank" style="padding:15px;border-radius:12px;background:#090e1a;border:1px solid rgba(52,211,153,0.25);text-decoration:none;color:#e2e8f0;display:block;"><div style="font-size:11px;font-weight:700;color:#34d399;margin-bottom:4px;"><span class="lang-en">⚙️ OPEN SOURCE</span><span class="lang-it">⚙️ OPEN SOURCE</span></div><strong style="font-size:14px;display:block;margin-bottom:4px;"><span class="lang-en">GitHub Protocol ↗</span><span class="lang-it">Protocollo su GitHub ↗</span></strong><span class="lang-en" style="font-size:12px;color:#94a3b8;">Public repository for Dual SHA-256 & portal code.</span><span class="lang-it" style="font-size:12px;color:#94a3b8;">Repository pubblico per consenso Dual SHA-256.</span></a>
 </div></div></div>
@@ -860,7 +860,7 @@
     try { await navigator.clipboard.writeText(addr); } catch (e) {}
     if (copyBtn) {
       const orig = copyBtn.innerHTML;
-      copyBtn.textContent = "✓";
+      copyBtn.textContent = "";
       setTimeout(() => { copyBtn.innerHTML = orig; }, 1500);
     }
   }
@@ -1146,10 +1146,10 @@ function openMobileWalletFallback() {
 
         if (isEnglish) {
             document.getElementById('walletAddress').innerHTML = `Connected: <strong style="color: #00ffcc;">${shortenedAddress}</strong>`;
-            document.getElementById('connectBtn').innerText = "Connected ✓";
+            document.getElementById('connectBtn').innerText = "Connected ";
         } else {
             document.getElementById('walletAddress').innerHTML = `Connesso: <strong style="color: #00ffcc;">${shortenedAddress}</strong>`;
-            document.getElementById('connectBtn').innerText = "Connesso ✓";
+            document.getElementById('connectBtn').innerText = "Connesso ";
         }
 
         document.getElementById('connectBtn').style.backgroundColor = "#2e7d32";
@@ -1480,7 +1480,7 @@ async function addTokenToWallet() {
       const active = (b.dataset.lang === (isIt ? 'it' : 'en'));
       b.classList.toggle('plt-opt-active', active);
       const chk = b.querySelector('.plt-chk');
-      if(chk) chk.textContent = active ? '✓' : '';
+      if(chk) chk.textContent = active ? '' : '';
     });
   }
 
@@ -1663,7 +1663,7 @@ window.addEventListener('load', () => {
       const active = (b.dataset.lang === (isIt ? 'it' : 'en'));
       b.classList.toggle('plt-opt-active', active);
       const chk = b.querySelector('.plt-chk');
-      if(chk) chk.textContent = active ? '✓' : '';
+      if(chk) chk.textContent = active ? '' : '';
     });
   }
 
@@ -1767,7 +1767,7 @@ window.addEventListener('load', () => {
   const d = document.getElementById('plt-lang-drop') || document.getElementById('wp-lang-drop');
   if(d){
     const b = (location.pathname.split('/').pop() || 'index-de.html').replace('-de.html', '.html');
-    d.innerHTML = '<button type="button" onclick="localStorage.setItem(\'plt_lang\',\'en\');location.href=\''+b+'\'"><span>🇬🇧 ENGLISH (ENG)</span></button><button type="button" onclick="localStorage.setItem(\'plt_lang\',\'it\');location.href=\''+b+'\'" style="margin-top:4px;"><span>🇮🇹 ITALIANO (ITA)</span></button><button type="button" class="plt-opt-active wp-opt-active" style="margin-top:4px;"><span>🇪🇸 ESPAÑOL (ESP)</span><span>✓</span></button>';
+    d.innerHTML = '<button type="button" onclick="location.href='index-fr.html';"><span>🇬🇧 ENGLISH (ENG)</span></button><button type="button" onclick="localStorage.setItem(\'plt_lang\',\'it\');location.href=\''+b+'\'" style="margin-top:4px;"><span>🇮🇹 ITALIANO (ITA)</span></button><button type="button" class="plt-opt-active wp-opt-active" style="margin-top:4px;"><span>🇪🇸 ESPAÑOL (ESP)</span><span></span></button>';
   }
 });
 </script>
@@ -1786,5 +1786,25 @@ window.addEventListener('load', () => {
 });
 </script>
 
+<script>
+document.addEventListener('click', function(){
+  var d = document.getElementById('wp-lang-drop');
+  if (d) d.style.display = 'none';
+});
+(function(){
+  if (!location.pathname.match(/-(es|fr|de)\.html$/)) {
+    var isIt = (localStorage.getItem('plt_lang') === 'it');
+    var lbl = document.getElementById('wp-lang-label');
+    if (lbl) lbl.textContent = isIt ? 'ITA' : 'ENG';
+    document.querySelectorAll('#wp-lang-drop [data-lang-opt]').forEach(function(b){
+      var act = (b.getAttribute('data-lang-opt') === (isIt ? 'it' : 'en'));
+      b.style.background = act ? 'rgba(52,211,153,0.2)' : 'transparent';
+      b.style.color = act ? '#34d399' : '#f8fafc';
+      var c = b.querySelector('.chk');
+      if (c) c.textContent = act ? '✓' : '';
+    });
+  }
+})();
+</script>
 </body>
 </html><script src="gt-live.js"></script>

@@ -341,7 +341,7 @@
     <div class="container">
         <div class="header-nav">
             <div class="lang-switch" style="position:relative;display:inline-block;z-index:1100;">
-  <button type="button" id="lang-dd-btn" onclick="const m=document.getElementById('lang-dd-menu');m.style.display=m.style.display==='block'?'none':'block';" style="display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:10px;background:rgba(15,23,42,0.92);border:1px solid rgba(52,211,153,0.4);color:#f8fafc;font-size:12.5px;font-weight:700;cursor:pointer;">🌐 <span id="lang-dd-cur">FR</span> ▾</button>
+  <button type="button" id="lang-dd-btn" onclick="location.href='index-de.html';" style="display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:10px;background:rgba(15,23,42,0.92);border:1px solid rgba(52,211,153,0.4);color:#f8fafc;font-size:12.5px;font-weight:700;cursor:pointer;">🌐 <span id="lang-dd-cur">FR</span> ▾</button>
   <div id="lang-dd-menu" style="display:none;position:absolute;right:0;top:38px;min-width:155px;background:#111827;border:1px solid rgba(52,211,153,0.4);border-radius:12px;padding:5px;box-shadow:0 14px 30px rgba(0,0,0,0.75);text-align:left;">
     <button type="button" id="btn-en" onclick="switchLang('en');document.getElementById('lang-dd-cur').textContent='ENG';document.getElementById('lang-dd-menu').style.display='none';" style="width:100%;text-align:left;background:transparent;border:none;color:#e2e8f0;padding:8px 10px;border-radius:8px;font-size:12.5px;font-weight:600;cursor:pointer;">🇬🇧 English (ENG)</button>
     <button type="button" id="btn-it" onclick="switchLang('it');document.getElementById('lang-dd-cur').textContent='ITA';document.getElementById('lang-dd-menu').style.display='none';" style="width:100%;text-align:left;background:transparent;border:none;color:#e2e8f0;padding:8px 10px;border-radius:8px;font-size:12.5px;font-weight:600;cursor:pointer;border-top:1px solid rgba(52,211,153,0.15);">🇮🇹 Italiano (ITA)</button>
@@ -1457,6 +1457,25 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 });
 </script>
-<script>window.addEventListener('load',()=>{const d=document.getElementById('plt-lang-drop')||document.getElementById('wp-lang-drop');if(d&&!d.querySelector('[data-de-link]')){const b=document.createElement('button');b.type='button';b.setAttribute('data-de-link','1');b.style.marginTop='4px';b.innerHTML='<span>🇩🇪 DEUTSCH (DEU)</span><span></span>';b.onclick=()=>{location.href='index-de.html';};d.appendChild(b);}});</script>
+<script>
+document.addEventListener('click', function(){
+  var d = document.getElementById('wp-lang-drop');
+  if (d) d.style.display = 'none';
+});
+(function(){
+  if (!location.pathname.match(/-(es|fr|de)\.html$/)) {
+    var isIt = (localStorage.getItem('plt_lang') === 'it');
+    var lbl = document.getElementById('wp-lang-label');
+    if (lbl) lbl.textContent = isIt ? 'ITA' : 'ENG';
+    document.querySelectorAll('#wp-lang-drop [data-lang-opt]').forEach(function(b){
+      var act = (b.getAttribute('data-lang-opt') === (isIt ? 'it' : 'en'));
+      b.style.background = act ? 'rgba(52,211,153,0.2)' : 'transparent';
+      b.style.color = act ? '#34d399' : '#f8fafc';
+      var c = b.querySelector('.chk');
+      if (c) c.textContent = act ? '✓' : '';
+    });
+  }
+})();
+</script>
 </body>
 </html><script src="gt-live.js"></script>

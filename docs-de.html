@@ -80,7 +80,7 @@
 })();
 </script>
 <div style="max-width:960px;margin:0 auto 14px;display:flex;justify-content:flex-end;gap:8px;">
-  <button type="button" class="lang-btn" onclick="setDocsLang('en')">ENG</button>
+  <button type="button" class="lang-btn" onclick="location.href='docs-de.html';">ENG</button>
   <button type="button" class="lang-btn" onclick="setDocsLang('it')">ITA</button>
 </div>
 <div style="max-width:960px;margin:0 auto 20px;padding:22px;border-radius:18px;background:#111827;border:1px solid rgba(52,211,153,.32);display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
@@ -485,7 +485,7 @@ window.addEventListener('load', () => {
   const d = document.getElementById('plt-lang-drop') || document.getElementById('wp-lang-drop');
   if(d){
     const b = (location.pathname.split('/').pop() || 'index-de.html').replace('-de.html', '.html');
-    d.innerHTML = '<button type="button" onclick="localStorage.setItem(\'plt_lang\',\'en\');location.href=\''+b+'\'"><span>🇬🇧 ENGLISH (ENG)</span></button><button type="button" onclick="localStorage.setItem(\'plt_lang\',\'it\');location.href=\''+b+'\'" style="margin-top:4px;"><span>🇮🇹 ITALIANO (ITA)</span></button><button type="button" class="plt-opt-active wp-opt-active" style="margin-top:4px;"><span>🇪🇸 ESPAÑOL (ESP)</span><span>✓</span></button>';
+    d.innerHTML = '<button type="button" onclick="location.href='docs-fr.html';"><span>🇬🇧 ENGLISH (ENG)</span></button><button type="button" onclick="localStorage.setItem(\'plt_lang\',\'it\');location.href=\''+b+'\'" style="margin-top:4px;"><span>🇮🇹 ITALIANO (ITA)</span></button><button type="button" class="plt-opt-active wp-opt-active" style="margin-top:4px;"><span>🇪🇸 ESPAÑOL (ESP)</span><span>✓</span></button>';
   }
 });
 </script>
@@ -504,4 +504,24 @@ window.addEventListener('load', () => {
 });
 </script>
 
+<script>
+document.addEventListener('click', function(){
+  var d = document.getElementById('wp-lang-drop');
+  if (d) d.style.display = 'none';
+});
+(function(){
+  if (!location.pathname.match(/-(es|fr|de)\.html$/)) {
+    var isIt = (localStorage.getItem('plt_lang') === 'it');
+    var lbl = document.getElementById('wp-lang-label');
+    if (lbl) lbl.textContent = isIt ? 'ITA' : 'ENG';
+    document.querySelectorAll('#wp-lang-drop [data-lang-opt]').forEach(function(b){
+      var act = (b.getAttribute('data-lang-opt') === (isIt ? 'it' : 'en'));
+      b.style.background = act ? 'rgba(52,211,153,0.2)' : 'transparent';
+      b.style.color = act ? '#34d399' : '#f8fafc';
+      var c = b.querySelector('.chk');
+      if (c) c.textContent = act ? '✓' : '';
+    });
+  }
+})();
+</script>
 </body></html>

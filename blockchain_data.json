@@ -41490,5 +41490,2525 @@
             "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
             "ricompensa": 50
         }
+    },
+    {
+        "index": 3458,
+        "timestamp": 1795694058966,
+        "previousHash": "00008b0d8e4373eaba2287db10eeed4ec0b523b844bc1a0f4228f3d58a01fc81",
+        "nonce": 53339,
+        "difficulty": 4,
+        "hash": "00006928bf653278df8ac22d79354fabfa15640f4a58039159c935f0d31e3f05",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3459,
+        "timestamp": 1795694179500,
+        "previousHash": "00006928bf653278df8ac22d79354fabfa15640f4a58039159c935f0d31e3f05",
+        "nonce": 12938,
+        "difficulty": 4,
+        "hash": "0000f933a4a0254959874c6424696402b821c8f3181f314aeab9d04236d76230",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3460,
+        "timestamp": 1795694299757,
+        "previousHash": "0000f933a4a0254959874c6424696402b821c8f3181f314aeab9d04236d76230",
+        "nonce": 15197,
+        "difficulty": 4,
+        "hash": "0000f9bb952c9ff5ef269e2d48db801f209c72b98d8f5aa65e44d060e2f4d549",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3461,
+        "timestamp": 1795694420003,
+        "previousHash": "0000f9bb952c9ff5ef269e2d48db801f209c72b98d8f5aa65e44d060e2f4d549",
+        "nonce": 24521,
+        "difficulty": 4,
+        "hash": "000080f9a4c06b808ca3923095289c1dab07a2f7903a3a84f79dc80393a294f3",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3462,
+        "timestamp": 1795694540220,
+        "previousHash": "000080f9a4c06b808ca3923095289c1dab07a2f7903a3a84f79dc80393a294f3",
+        "nonce": 77299,
+        "difficulty": 4,
+        "hash": "0000857182823de1f4ec2d26200feec752fb54407b0f24a92b29bc3a8e8eb1b1",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3463,
+        "timestamp": 1795694660779,
+        "previousHash": "0000857182823de1f4ec2d26200feec752fb54407b0f24a92b29bc3a8e8eb1b1",
+        "nonce": 26796,
+        "difficulty": 4,
+        "hash": "0000726fc8741f2b2f7622958af4b0373bb5955dcb84be5b8d84afe86e3b1696",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3464,
+        "timestamp": 1795694781114,
+        "previousHash": "0000726fc8741f2b2f7622958af4b0373bb5955dcb84be5b8d84afe86e3b1696",
+        "nonce": 118729,
+        "difficulty": 4,
+        "hash": "00009fcae1ba7bb9fe241b3fe51feeb4491a3457278510a150c9d5fd944abe58",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3465,
+        "timestamp": 1795694902124,
+        "previousHash": "00009fcae1ba7bb9fe241b3fe51feeb4491a3457278510a150c9d5fd944abe58",
+        "nonce": 28448,
+        "difficulty": 4,
+        "hash": "00004ef3b4e30df6ee3bb70a487348dcc39cb6514bb8bd86b04b7c498e8a9226",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3466,
+        "timestamp": 1795695022483,
+        "previousHash": "00004ef3b4e30df6ee3bb70a487348dcc39cb6514bb8bd86b04b7c498e8a9226",
+        "nonce": 25161,
+        "difficulty": 4,
+        "hash": "00000a2869d916f99051a5b22e259f23a40d7672b59a018beb7b8f358782ad20",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3467,
+        "timestamp": 1795695142793,
+        "previousHash": "00000a2869d916f99051a5b22e259f23a40d7672b59a018beb7b8f358782ad20",
+        "nonce": 40926,
+        "difficulty": 4,
+        "hash": "000082b25320d674e885664c4bd5d52672e271106cfb0d773fd9b10935af3130",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3468,
+        "timestamp": 1795695263177,
+        "previousHash": "000082b25320d674e885664c4bd5d52672e271106cfb0d773fd9b10935af3130",
+        "nonce": 11312,
+        "difficulty": 4,
+        "hash": "0000a7a69981b7561fe809e8491412530fca238968275f60e377bad8179dce1d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3469,
+        "timestamp": 1795695383385,
+        "previousHash": "0000a7a69981b7561fe809e8491412530fca238968275f60e377bad8179dce1d",
+        "nonce": 25496,
+        "difficulty": 4,
+        "hash": "00008aeae6d397bc56292002514e932d0d81b06f4102f149f14ef5d71360ca64",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3470,
+        "timestamp": 1795695503704,
+        "previousHash": "00008aeae6d397bc56292002514e932d0d81b06f4102f149f14ef5d71360ca64",
+        "nonce": 109857,
+        "difficulty": 4,
+        "hash": "000085cda8a1892fc85413caffcc940416429fb6746b9792ac8065d559fb62f5",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3471,
+        "timestamp": 1795695624601,
+        "previousHash": "000085cda8a1892fc85413caffcc940416429fb6746b9792ac8065d559fb62f5",
+        "nonce": 54686,
+        "difficulty": 4,
+        "hash": "000005461c6852e112bad6f650d37f5e1932b16002d1bd547d1f31de03bc0840",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3472,
+        "timestamp": 1795695745153,
+        "previousHash": "000005461c6852e112bad6f650d37f5e1932b16002d1bd547d1f31de03bc0840",
+        "nonce": 53382,
+        "difficulty": 4,
+        "hash": "000053c74aaa80e9f3d8662d4c9a036f7fddfce1f53f72fb4d10aabf68ba445a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3473,
+        "timestamp": 1795695865634,
+        "previousHash": "000053c74aaa80e9f3d8662d4c9a036f7fddfce1f53f72fb4d10aabf68ba445a",
+        "nonce": 46318,
+        "difficulty": 4,
+        "hash": "00000901849b4700e5310b7ce1c74cb3071c563f2b3d53b0964a4c1d0b00a02f",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3474,
+        "timestamp": 1795695986099,
+        "previousHash": "00000901849b4700e5310b7ce1c74cb3071c563f2b3d53b0964a4c1d0b00a02f",
+        "nonce": 9837,
+        "difficulty": 4,
+        "hash": "0000004a1952ac23095fa132ee61acf476c647760a29770d195748272091608c",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3475,
+        "timestamp": 1795696106297,
+        "previousHash": "0000004a1952ac23095fa132ee61acf476c647760a29770d195748272091608c",
+        "nonce": 95584,
+        "difficulty": 4,
+        "hash": "000088b1e153a9203033f57e6ad05fb7bcc4a2e5fd780d33a088c73af26652ef",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3476,
+        "timestamp": 1795696227137,
+        "previousHash": "000088b1e153a9203033f57e6ad05fb7bcc4a2e5fd780d33a088c73af26652ef",
+        "nonce": 146047,
+        "difficulty": 4,
+        "hash": "00005723007cb177cf2a1221071d5627a24c05d200f1f6192b35b0ad480ed9ef",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3477,
+        "timestamp": 1795696348326,
+        "previousHash": "00005723007cb177cf2a1221071d5627a24c05d200f1f6192b35b0ad480ed9ef",
+        "nonce": 134343,
+        "difficulty": 4,
+        "hash": "0000cf7c2d443f1c4e3115ebceb5dccd26280ab5d58aebf4d82c17fced50e2bc",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3478,
+        "timestamp": 1795696469428,
+        "previousHash": "0000cf7c2d443f1c4e3115ebceb5dccd26280ab5d58aebf4d82c17fced50e2bc",
+        "nonce": 113274,
+        "difficulty": 4,
+        "hash": "00007f1c6be9d4971e2b614017ca6583160588945234beca3a1e41914b9408e7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3479,
+        "timestamp": 1795696590395,
+        "previousHash": "00007f1c6be9d4971e2b614017ca6583160588945234beca3a1e41914b9408e7",
+        "nonce": 38277,
+        "difficulty": 4,
+        "hash": "0000c5daf41eb5664d0c4d57a80140b816aa7ca3961178f7a3100400a0f4342b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3480,
+        "timestamp": 1795696710780,
+        "previousHash": "0000c5daf41eb5664d0c4d57a80140b816aa7ca3961178f7a3100400a0f4342b",
+        "nonce": 64995,
+        "difficulty": 4,
+        "hash": "0000f7b8463579f5cbbfa952d4664fd2a9ec26e3b62a4e678fa6a811c61c84f5",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3481,
+        "timestamp": 1795696831358,
+        "previousHash": "0000f7b8463579f5cbbfa952d4664fd2a9ec26e3b62a4e678fa6a811c61c84f5",
+        "nonce": 62174,
+        "difficulty": 4,
+        "hash": "00005811f51ac4fefa2e798183c3622eb6e90f7156b42e1b7a656cecb303ac1e",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3482,
+        "timestamp": 1795696951947,
+        "previousHash": "00005811f51ac4fefa2e798183c3622eb6e90f7156b42e1b7a656cecb303ac1e",
+        "nonce": 129697,
+        "difficulty": 4,
+        "hash": "00009e8ad1485fa512c1d11e51fbc134f8985e42e0a9e5999f03058a31e785f4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3483,
+        "timestamp": 1795697073024,
+        "previousHash": "00009e8ad1485fa512c1d11e51fbc134f8985e42e0a9e5999f03058a31e785f4",
+        "nonce": 143709,
+        "difficulty": 4,
+        "hash": "000009a5607179c30b23270ed6a455f3cd15d589c4e93bf46f72a1fef55b2f70",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3484,
+        "timestamp": 1795697194170,
+        "previousHash": "000009a5607179c30b23270ed6a455f3cd15d589c4e93bf46f72a1fef55b2f70",
+        "nonce": 83764,
+        "difficulty": 4,
+        "hash": "0000d2ce7e7bbec2b60bb34d8f60c2960b006f26faca9d02cb7fcc8c9ed1775c",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3485,
+        "timestamp": 1795697314889,
+        "previousHash": "0000d2ce7e7bbec2b60bb34d8f60c2960b006f26faca9d02cb7fcc8c9ed1775c",
+        "nonce": 121706,
+        "difficulty": 4,
+        "hash": "000010049dbb8fde7edb481bed309f45d2b74e8692a464b0fc5f2762dc13a7b7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3486,
+        "timestamp": 1795697435943,
+        "previousHash": "000010049dbb8fde7edb481bed309f45d2b74e8692a464b0fc5f2762dc13a7b7",
+        "nonce": 107637,
+        "difficulty": 4,
+        "hash": "0000413f4ac0689331368861c15e953bf56051f66e229ed3685aa345ba8e7889",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3487,
+        "timestamp": 1795697556904,
+        "previousHash": "0000413f4ac0689331368861c15e953bf56051f66e229ed3685aa345ba8e7889",
+        "nonce": 137817,
+        "difficulty": 4,
+        "hash": "0000e1b1f298d692f21252600f76d9882a7d6d34e2c1817170bdd19e915ddd5d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3488,
+        "timestamp": 1795697678012,
+        "previousHash": "0000e1b1f298d692f21252600f76d9882a7d6d34e2c1817170bdd19e915ddd5d",
+        "nonce": 20707,
+        "difficulty": 4,
+        "hash": "00002085125ce0bc9cd15c83f2d49f68aa211e80462d82f149e9fcd6217c6cbf",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3489,
+        "timestamp": 1795697798289,
+        "previousHash": "00002085125ce0bc9cd15c83f2d49f68aa211e80462d82f149e9fcd6217c6cbf",
+        "nonce": 94149,
+        "difficulty": 4,
+        "hash": "000056e0cd9dbc152126ceba8b4df645568b6fab756a82873e2a6082fc203d1f",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3490,
+        "timestamp": 1795697919103,
+        "previousHash": "000056e0cd9dbc152126ceba8b4df645568b6fab756a82873e2a6082fc203d1f",
+        "nonce": 33677,
+        "difficulty": 4,
+        "hash": "0000f4fd72f65db065265f6c2150a767935e225782778fd417f8eb0f1247a8ae",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3491,
+        "timestamp": 1795698039481,
+        "previousHash": "0000f4fd72f65db065265f6c2150a767935e225782778fd417f8eb0f1247a8ae",
+        "nonce": 47426,
+        "difficulty": 4,
+        "hash": "000065ad4679c837869da4220096890eb6c8a06f8f405b6f93f93f14546e8331",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3492,
+        "timestamp": 1795698159990,
+        "previousHash": "000065ad4679c837869da4220096890eb6c8a06f8f405b6f93f93f14546e8331",
+        "nonce": 16053,
+        "difficulty": 4,
+        "hash": "0000e0aa5700d7fdcf35ede9dbb2959efab69b20242f7079f51607cdb519c32a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3493,
+        "timestamp": 1795698280239,
+        "previousHash": "0000e0aa5700d7fdcf35ede9dbb2959efab69b20242f7079f51607cdb519c32a",
+        "nonce": 57959,
+        "difficulty": 4,
+        "hash": "00005dabfdff0bd4e943a942881271e4c92360d20b837f23748b4bd0a76d4910",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3494,
+        "timestamp": 1795698400787,
+        "previousHash": "00005dabfdff0bd4e943a942881271e4c92360d20b837f23748b4bd0a76d4910",
+        "nonce": 1819,
+        "difficulty": 4,
+        "hash": "00005168b548436158eb6c3ef4be1b3bbc085e7d6dc39274e8edfa7d511da67b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3495,
+        "timestamp": 1795698520911,
+        "previousHash": "00005168b548436158eb6c3ef4be1b3bbc085e7d6dc39274e8edfa7d511da67b",
+        "nonce": 78,
+        "difficulty": 4,
+        "hash": "00002e5396716f3b0911650d3db402ca800375400620d52cd8c39ac9bf3fb3f7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3496,
+        "timestamp": 1795698641028,
+        "previousHash": "00002e5396716f3b0911650d3db402ca800375400620d52cd8c39ac9bf3fb3f7",
+        "nonce": 41147,
+        "difficulty": 4,
+        "hash": "0000516390e28719e6fcba8bca3a90e597165849db6deb545d2c8c036564204a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3497,
+        "timestamp": 1795698761505,
+        "previousHash": "0000516390e28719e6fcba8bca3a90e597165849db6deb545d2c8c036564204a",
+        "nonce": 159301,
+        "difficulty": 4,
+        "hash": "00005b5d289900037f0c15c6f2bdf059fc0648c356c7ec309e9295299799612d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3498,
+        "timestamp": 1795698882782,
+        "previousHash": "00005b5d289900037f0c15c6f2bdf059fc0648c356c7ec309e9295299799612d",
+        "nonce": 317663,
+        "difficulty": 4,
+        "hash": "0000c6bb077c20975ab605a38047258a3b5cebe2c4c2d7c3d9d1f70167862e13",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3499,
+        "timestamp": 1795699005065,
+        "previousHash": "0000c6bb077c20975ab605a38047258a3b5cebe2c4c2d7c3d9d1f70167862e13",
+        "nonce": 65057,
+        "difficulty": 4,
+        "hash": "0000afacd4dcd2d1643683a3dbc187d5ef36bf897653a52eb844b063f07162ac",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3500,
+        "timestamp": 1795699125634,
+        "previousHash": "0000afacd4dcd2d1643683a3dbc187d5ef36bf897653a52eb844b063f07162ac",
+        "nonce": 204448,
+        "difficulty": 4,
+        "hash": "000093e25f1f02e755449d265398610a8f546ed5fb47df4450846528cceaebf8",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3501,
+        "timestamp": 1795699247177,
+        "previousHash": "000093e25f1f02e755449d265398610a8f546ed5fb47df4450846528cceaebf8",
+        "nonce": 41983,
+        "difficulty": 4,
+        "hash": "000079f18d44a827840e097138bcd14a6dcf9f8635927c249ab59ff9b0f45de1",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3502,
+        "timestamp": 1795699367636,
+        "previousHash": "000079f18d44a827840e097138bcd14a6dcf9f8635927c249ab59ff9b0f45de1",
+        "nonce": 12246,
+        "difficulty": 4,
+        "hash": "0000b9dcdac15973975733bfd3641c6f76a640ca1b0f9b4827989c8d0bcc6281",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3503,
+        "timestamp": 1795699487854,
+        "previousHash": "0000b9dcdac15973975733bfd3641c6f76a640ca1b0f9b4827989c8d0bcc6281",
+        "nonce": 46458,
+        "difficulty": 4,
+        "hash": "0000736387aebf95c682ad5ab1453f3b174778a234580bacf65828d849f73336",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3504,
+        "timestamp": 1795699608325,
+        "previousHash": "0000736387aebf95c682ad5ab1453f3b174778a234580bacf65828d849f73336",
+        "nonce": 70615,
+        "difficulty": 4,
+        "hash": "00004ae8d1419a41a9d5cd8b48d6a00840c8820a40947ce8bab8f46a610847e8",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3505,
+        "timestamp": 1795699728933,
+        "previousHash": "00004ae8d1419a41a9d5cd8b48d6a00840c8820a40947ce8bab8f46a610847e8",
+        "nonce": 86127,
+        "difficulty": 4,
+        "hash": "00008c485e399f83076180fb7b404b19bc49e06cf0205e688502bb9bd2505dfd",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3506,
+        "timestamp": 1795699849817,
+        "previousHash": "00008c485e399f83076180fb7b404b19bc49e06cf0205e688502bb9bd2505dfd",
+        "nonce": 12004,
+        "difficulty": 4,
+        "hash": "000033ed80ef29495f5731ac5ff0715ed922875a46c88ae5ddf8a7601dcf156d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3507,
+        "timestamp": 1795737663664,
+        "previousHash": "000033ed80ef29495f5731ac5ff0715ed922875a46c88ae5ddf8a7601dcf156d",
+        "nonce": 6197,
+        "difficulty": 4,
+        "hash": "0000794778d33867f1e69382a3960e13b3cd210835c1e3b1739cfbc4353b24ed",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3508,
+        "timestamp": 1795737783912,
+        "previousHash": "0000794778d33867f1e69382a3960e13b3cd210835c1e3b1739cfbc4353b24ed",
+        "nonce": 27642,
+        "difficulty": 4,
+        "hash": "0000b38d4373055a99f1b0039e63b764e1ee13270b1d1310ffaa27ffacf00cca",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3509,
+        "timestamp": 1795737904182,
+        "previousHash": "0000b38d4373055a99f1b0039e63b764e1ee13270b1d1310ffaa27ffacf00cca",
+        "nonce": 15153,
+        "difficulty": 4,
+        "hash": "0000c73a155a2761dbdc3939501b376a4a2904b614877914a32029181a80907e",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3510,
+        "timestamp": 1795738024428,
+        "previousHash": "0000c73a155a2761dbdc3939501b376a4a2904b614877914a32029181a80907e",
+        "nonce": 19760,
+        "difficulty": 4,
+        "hash": "0000e6ca4c097d6b984167a398c5d7eb40335b7b9f53ab8bbe9f02149ad1a683",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3511,
+        "timestamp": 1795738144721,
+        "previousHash": "0000e6ca4c097d6b984167a398c5d7eb40335b7b9f53ab8bbe9f02149ad1a683",
+        "nonce": 17518,
+        "difficulty": 4,
+        "hash": "0000ec07616d7d62d0885a319e3afec58f79d72042172bffe23de06b36beb319",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3512,
+        "timestamp": 1795738264968,
+        "previousHash": "0000ec07616d7d62d0885a319e3afec58f79d72042172bffe23de06b36beb319",
+        "nonce": 21845,
+        "difficulty": 4,
+        "hash": "000008a9dd04f386beb7d656a603d4e371e87acdb77ec62f836ab286e6fd838f",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3513,
+        "timestamp": 1795738385252,
+        "previousHash": "000008a9dd04f386beb7d656a603d4e371e87acdb77ec62f836ab286e6fd838f",
+        "nonce": 10010,
+        "difficulty": 4,
+        "hash": "0000a613904ce26d3e61158c8029f5b735a698012c7f4947f196738649bd6466",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3514,
+        "timestamp": 1795738505453,
+        "previousHash": "0000a613904ce26d3e61158c8029f5b735a698012c7f4947f196738649bd6466",
+        "nonce": 22451,
+        "difficulty": 4,
+        "hash": "0000c0f68a99acb428724f6e69993a52f09d7d5874f629f5977b3536a9c50fa6",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3515,
+        "timestamp": 1795738625736,
+        "previousHash": "0000c0f68a99acb428724f6e69993a52f09d7d5874f629f5977b3536a9c50fa6",
+        "nonce": 107413,
+        "difficulty": 4,
+        "hash": "00000a78cd7a729c66a3c3b53e7422493a329de811df2b5b9654481f5c7a681f",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3516,
+        "timestamp": 1795738746649,
+        "previousHash": "00000a78cd7a729c66a3c3b53e7422493a329de811df2b5b9654481f5c7a681f",
+        "nonce": 121606,
+        "difficulty": 4,
+        "hash": "0000d2e0226b0a8175c7c37d838e2b425c06a5b0663be1c79dea4e02bdb4e298",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3517,
+        "timestamp": 1795738867625,
+        "previousHash": "0000d2e0226b0a8175c7c37d838e2b425c06a5b0663be1c79dea4e02bdb4e298",
+        "nonce": 40344,
+        "difficulty": 4,
+        "hash": "000068ae5ecfeec51018a10a9ac032c3df6d1121a9e945403436a4af76c94f97",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3518,
+        "timestamp": 1795738987987,
+        "previousHash": "000068ae5ecfeec51018a10a9ac032c3df6d1121a9e945403436a4af76c94f97",
+        "nonce": 96565,
+        "difficulty": 4,
+        "hash": "0000ea8d4dccbbc62268f2282dcdb019d785f4e5cf158d30ddb14b0548b56fae",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3519,
+        "timestamp": 1795739108777,
+        "previousHash": "0000ea8d4dccbbc62268f2282dcdb019d785f4e5cf158d30ddb14b0548b56fae",
+        "nonce": 57553,
+        "difficulty": 4,
+        "hash": "00003fd440dfb7ac8c49540f7ccb621194d06542f61160c40387f9dbd0508454",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3520,
+        "timestamp": 1795739229311,
+        "previousHash": "00003fd440dfb7ac8c49540f7ccb621194d06542f61160c40387f9dbd0508454",
+        "nonce": 85637,
+        "difficulty": 4,
+        "hash": "00001c9790b9dd70fb92738f12a49789ce99a5a50e26c649adf72c4570a544e9",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3521,
+        "timestamp": 1795739350010,
+        "previousHash": "00001c9790b9dd70fb92738f12a49789ce99a5a50e26c649adf72c4570a544e9",
+        "nonce": 87671,
+        "difficulty": 4,
+        "hash": "00001aadbaaed6a57a2f98f0d20b84b160442fd22b974a118704270945c448d9",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3522,
+        "timestamp": 1795739470754,
+        "previousHash": "00001aadbaaed6a57a2f98f0d20b84b160442fd22b974a118704270945c448d9",
+        "nonce": 76180,
+        "difficulty": 4,
+        "hash": "0000cb84cc485465dbf8ef543c01b87bcef12ccce3dccd66a1559ad8e062e484",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3523,
+        "timestamp": 1795739591393,
+        "previousHash": "0000cb84cc485465dbf8ef543c01b87bcef12ccce3dccd66a1559ad8e062e484",
+        "nonce": 111547,
+        "difficulty": 4,
+        "hash": "0000504092b1c5c1dd8b7f9b36990810b5602d076d98cbf52fd0e3a41e9a9138",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3524,
+        "timestamp": 1795864475886,
+        "previousHash": "0000504092b1c5c1dd8b7f9b36990810b5602d076d98cbf52fd0e3a41e9a9138",
+        "nonce": 9501,
+        "difficulty": 4,
+        "hash": "00006a01e4e12678ea7218e59a451cc62159d3c2653295358f759c36d2b866c4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3525,
+        "timestamp": 1795864596105,
+        "previousHash": "00006a01e4e12678ea7218e59a451cc62159d3c2653295358f759c36d2b866c4",
+        "nonce": 135493,
+        "difficulty": 4,
+        "hash": "0000da8269c44c8e198b5f7ad3c7c89c15ba0ca6299fd821d42a1f70cec8f474",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3526,
+        "timestamp": 1795864717254,
+        "previousHash": "0000da8269c44c8e198b5f7ad3c7c89c15ba0ca6299fd821d42a1f70cec8f474",
+        "nonce": 4609,
+        "difficulty": 4,
+        "hash": "00001b3520a4ffd60d468ad1fee783bf41f8736987927ffeb1b46b8045c9162d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3527,
+        "timestamp": 1795864837411,
+        "previousHash": "00001b3520a4ffd60d468ad1fee783bf41f8736987927ffeb1b46b8045c9162d",
+        "nonce": 2808,
+        "difficulty": 4,
+        "hash": "00005e00e13d8db0f0028ea81291bd435e4a10330d1812c2e8bed52efdd2ba4d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3528,
+        "timestamp": 1795864957555,
+        "previousHash": "00005e00e13d8db0f0028ea81291bd435e4a10330d1812c2e8bed52efdd2ba4d",
+        "nonce": 118231,
+        "difficulty": 4,
+        "hash": "0000c4cc3090a6d1aa8a629e04e4543450477e82a4641c3050f5263e7626efcd",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3529,
+        "timestamp": 1795865078532,
+        "previousHash": "0000c4cc3090a6d1aa8a629e04e4543450477e82a4641c3050f5263e7626efcd",
+        "nonce": 378774,
+        "difficulty": 4,
+        "hash": "000087a32eeda2059a8610e286225df38f49d05756a993eb4cb6d09291254220",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3530,
+        "timestamp": 1795865201379,
+        "previousHash": "000087a32eeda2059a8610e286225df38f49d05756a993eb4cb6d09291254220",
+        "nonce": 26172,
+        "difficulty": 4,
+        "hash": "000021d523f41bcaeb1adf59719e7d881f07edfd7bee784a61207f45bc29286e",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3531,
+        "timestamp": 1795865321723,
+        "previousHash": "000021d523f41bcaeb1adf59719e7d881f07edfd7bee784a61207f45bc29286e",
+        "nonce": 1674,
+        "difficulty": 4,
+        "hash": "0000834a259554027dd68a0404313405c4f2b4e7ccc2591cbe8cb70c7cac05b4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3532,
+        "timestamp": 1795865441847,
+        "previousHash": "0000834a259554027dd68a0404313405c4f2b4e7ccc2591cbe8cb70c7cac05b4",
+        "nonce": 30576,
+        "difficulty": 4,
+        "hash": "0000cd52edf178602bbf1a955ebd7532aeaf64df85aec3f74eb070618248f1b3",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3533,
+        "timestamp": 1795865562196,
+        "previousHash": "0000cd52edf178602bbf1a955ebd7532aeaf64df85aec3f74eb070618248f1b3",
+        "nonce": 111085,
+        "difficulty": 4,
+        "hash": "0000779c793e6c51cee0202683222945ddeb790a56bb2d2f41a594dd99bd7dcc",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3534,
+        "timestamp": 1795865683216,
+        "previousHash": "0000779c793e6c51cee0202683222945ddeb790a56bb2d2f41a594dd99bd7dcc",
+        "nonce": 48576,
+        "difficulty": 4,
+        "hash": "0000afa43894f44e45fa44e85778025cf66801fa42c335d9da35243ee5c46c1c",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3535,
+        "timestamp": 1795865803698,
+        "previousHash": "0000afa43894f44e45fa44e85778025cf66801fa42c335d9da35243ee5c46c1c",
+        "nonce": 68353,
+        "difficulty": 4,
+        "hash": "0000b82711b76b87ab2d4678e1c49b9725414cc2b9bd43165d6dd13a34631f90",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3536,
+        "timestamp": 1795865924297,
+        "previousHash": "0000b82711b76b87ab2d4678e1c49b9725414cc2b9bd43165d6dd13a34631f90",
+        "nonce": 12879,
+        "difficulty": 4,
+        "hash": "00000add8f4d10fee615a2ed2f3c929fd5bbcac702a139d45e04dfb573d284c4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3537,
+        "timestamp": 1795866044521,
+        "previousHash": "00000add8f4d10fee615a2ed2f3c929fd5bbcac702a139d45e04dfb573d284c4",
+        "nonce": 41996,
+        "difficulty": 4,
+        "hash": "0000f10e7e47a60ef7abadf4ab50e2af346564a0e6724fab3501ef0c99690f85",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3538,
+        "timestamp": 1795866164965,
+        "previousHash": "0000f10e7e47a60ef7abadf4ab50e2af346564a0e6724fab3501ef0c99690f85",
+        "nonce": 59309,
+        "difficulty": 4,
+        "hash": "0000b12773834a159de21d4e0213474dea00626f3e1b034a81b4db6d8c43f3d4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3539,
+        "timestamp": 1795866285571,
+        "previousHash": "0000b12773834a159de21d4e0213474dea00626f3e1b034a81b4db6d8c43f3d4",
+        "nonce": 88918,
+        "difficulty": 4,
+        "hash": "0000c98b09d8466f3a04e70b9d9b01dc37f8f0e3db521d09362bd30c71281cc5",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3540,
+        "timestamp": 1795866406373,
+        "previousHash": "0000c98b09d8466f3a04e70b9d9b01dc37f8f0e3db521d09362bd30c71281cc5",
+        "nonce": 1560,
+        "difficulty": 4,
+        "hash": "00000c2a24c2c696db338cc562a95aec9372e5fb586b5a998ca8d7299c0a7755",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3541,
+        "timestamp": 1795866526508,
+        "previousHash": "00000c2a24c2c696db338cc562a95aec9372e5fb586b5a998ca8d7299c0a7755",
+        "nonce": 83949,
+        "difficulty": 4,
+        "hash": "000065f297ce08b52dbe8b7360514d70299c13380b74d2752ec13421522a7a1b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3542,
+        "timestamp": 1795866647218,
+        "previousHash": "000065f297ce08b52dbe8b7360514d70299c13380b74d2752ec13421522a7a1b",
+        "nonce": 256050,
+        "difficulty": 4,
+        "hash": "00001b482bec09c73ffff8847d0508a9b042e026a56552687a0f281d90f1b6e7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3543,
+        "timestamp": 1795866769143,
+        "previousHash": "00001b482bec09c73ffff8847d0508a9b042e026a56552687a0f281d90f1b6e7",
+        "nonce": 85678,
+        "difficulty": 4,
+        "hash": "0000fcd1d9132e75d21fe22a8521d9498f84ceb9e2ab68fb05b2f98a2297d47c",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3544,
+        "timestamp": 1795866889894,
+        "previousHash": "0000fcd1d9132e75d21fe22a8521d9498f84ceb9e2ab68fb05b2f98a2297d47c",
+        "nonce": 109153,
+        "difficulty": 4,
+        "hash": "00004eb18b3868ffa3900a4a4835a8d2c92532719c55eb759fa0cf0fb9d5d71a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3545,
+        "timestamp": 1795867010812,
+        "previousHash": "00004eb18b3868ffa3900a4a4835a8d2c92532719c55eb759fa0cf0fb9d5d71a",
+        "nonce": 65132,
+        "difficulty": 4,
+        "hash": "000044325092cd643c5e6cfc1f72c4699650e2655329069644eaf11128495fd4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3546,
+        "timestamp": 1795867131437,
+        "previousHash": "000044325092cd643c5e6cfc1f72c4699650e2655329069644eaf11128495fd4",
+        "nonce": 12618,
+        "difficulty": 4,
+        "hash": "0000167a1fe6ff590d6ff1dea8eacb3b48b7075515f86cef6316dbff612b5360",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3547,
+        "timestamp": 1795867251654,
+        "previousHash": "0000167a1fe6ff590d6ff1dea8eacb3b48b7075515f86cef6316dbff612b5360",
+        "nonce": 8561,
+        "difficulty": 4,
+        "hash": "00001ad563a167921693f42f83080a4fbce9eaf4736a41999005fe12de03f90a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3548,
+        "timestamp": 1795867371840,
+        "previousHash": "00001ad563a167921693f42f83080a4fbce9eaf4736a41999005fe12de03f90a",
+        "nonce": 299726,
+        "difficulty": 4,
+        "hash": "0000f1f6cf26d607e2f8b1dad59d5ac326036318cee071efe5bb5608d4b52f08",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3549,
+        "timestamp": 1795867494342,
+        "previousHash": "0000f1f6cf26d607e2f8b1dad59d5ac326036318cee071efe5bb5608d4b52f08",
+        "nonce": 13506,
+        "difficulty": 4,
+        "hash": "000083e2a2bbdfb74fe8c9abd07a37a943286da9db4d659463087adf7e8e0cdd",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3550,
+        "timestamp": 1795867614576,
+        "previousHash": "000083e2a2bbdfb74fe8c9abd07a37a943286da9db4d659463087adf7e8e0cdd",
+        "nonce": 179232,
+        "difficulty": 4,
+        "hash": "0000a7bdc68be1ceef3819e161289eee7ebdf4b6fd12170c782a073157e8be6e",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3551,
+        "timestamp": 1795867736059,
+        "previousHash": "0000a7bdc68be1ceef3819e161289eee7ebdf4b6fd12170c782a073157e8be6e",
+        "nonce": 19862,
+        "difficulty": 4,
+        "hash": "000072b32280ddb88731c79d07971647a4d0e639079263f09619e26979e7184d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3552,
+        "timestamp": 1795867856295,
+        "previousHash": "000072b32280ddb88731c79d07971647a4d0e639079263f09619e26979e7184d",
+        "nonce": 42278,
+        "difficulty": 4,
+        "hash": "000077a5c77419b679deadcd2472967616a9b7f43355e582c212120cd92ed43a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3553,
+        "timestamp": 1795867976759,
+        "previousHash": "000077a5c77419b679deadcd2472967616a9b7f43355e582c212120cd92ed43a",
+        "nonce": 275755,
+        "difficulty": 4,
+        "hash": "0000d5a04e971e680d6958210f9a554b309451f5072d0dfdd8a9ca7a362d2a8c",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3554,
+        "timestamp": 1795868098795,
+        "previousHash": "0000d5a04e971e680d6958210f9a554b309451f5072d0dfdd8a9ca7a362d2a8c",
+        "nonce": 14756,
+        "difficulty": 4,
+        "hash": "000008204d155a98d982dda1717024e200278990f8c0016ce56b087167d47421",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3555,
+        "timestamp": 1795868219014,
+        "previousHash": "000008204d155a98d982dda1717024e200278990f8c0016ce56b087167d47421",
+        "nonce": 2671,
+        "difficulty": 4,
+        "hash": "00001d4fb3f94af02b17139cf1fb93a3976a8affd5c6a51cae5531e3ff73e049",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3556,
+        "timestamp": 1795868339142,
+        "previousHash": "00001d4fb3f94af02b17139cf1fb93a3976a8affd5c6a51cae5531e3ff73e049",
+        "nonce": 39296,
+        "difficulty": 4,
+        "hash": "0000fdb8d348835b51c42a15384337cf738af4bc88d8bc970658ac521ee17c2c",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3557,
+        "timestamp": 1795868459544,
+        "previousHash": "0000fdb8d348835b51c42a15384337cf738af4bc88d8bc970658ac521ee17c2c",
+        "nonce": 42691,
+        "difficulty": 4,
+        "hash": "00008e18dba3eb3447f3f4a98db19135a696bd0df3e0b6c853617b4b552d4a52",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3558,
+        "timestamp": 1795868580095,
+        "previousHash": "00008e18dba3eb3447f3f4a98db19135a696bd0df3e0b6c853617b4b552d4a52",
+        "nonce": 35446,
+        "difficulty": 4,
+        "hash": "0000593d5e4e9e27a9f40ef9426ad903e16c55f9a62d85fb790ab073e18ac981",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3559,
+        "timestamp": 1795868700614,
+        "previousHash": "0000593d5e4e9e27a9f40ef9426ad903e16c55f9a62d85fb790ab073e18ac981",
+        "nonce": 153615,
+        "difficulty": 4,
+        "hash": "000079b151b715e63e0a57643b9bb3a5eacde82979f8e19b5cddfe68b6db37a1",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3560,
+        "timestamp": 1795868821842,
+        "previousHash": "000079b151b715e63e0a57643b9bb3a5eacde82979f8e19b5cddfe68b6db37a1",
+        "nonce": 45442,
+        "difficulty": 4,
+        "hash": "000086625d14660dec9287ff3dd105dfa04ff9946f53ee90f5701f1230aca4a7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3561,
+        "timestamp": 1795868942278,
+        "previousHash": "000086625d14660dec9287ff3dd105dfa04ff9946f53ee90f5701f1230aca4a7",
+        "nonce": 64943,
+        "difficulty": 4,
+        "hash": "00006861102146c62079c0cd6868029e01ed41d8ef1aa40bc229968085c798fc",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3562,
+        "timestamp": 1795869062893,
+        "previousHash": "00006861102146c62079c0cd6868029e01ed41d8ef1aa40bc229968085c798fc",
+        "nonce": 23385,
+        "difficulty": 4,
+        "hash": "00008f1775ed3e96f189f7574b9991af800e36d4765ec4c92d39906231dd9dc2",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3563,
+        "timestamp": 1795869183198,
+        "previousHash": "00008f1775ed3e96f189f7574b9991af800e36d4765ec4c92d39906231dd9dc2",
+        "nonce": 85852,
+        "difficulty": 4,
+        "hash": "0000b147b3f2ec9d36b2eef1d609933f80f3745a5b5f3ce2bb06f7179b29cc09",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3564,
+        "timestamp": 1795869303934,
+        "previousHash": "0000b147b3f2ec9d36b2eef1d609933f80f3745a5b5f3ce2bb06f7179b29cc09",
+        "nonce": 26338,
+        "difficulty": 4,
+        "hash": "0000224ba730852b45b26cc55664bb1752440324ba1ed4c48f16e3875f2737bd",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3565,
+        "timestamp": 1795869424264,
+        "previousHash": "0000224ba730852b45b26cc55664bb1752440324ba1ed4c48f16e3875f2737bd",
+        "nonce": 69053,
+        "difficulty": 4,
+        "hash": "0000796111c8cb11f4c3cd5c560de69304479411c3f0350d50fdd403d286eb5a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3566,
+        "timestamp": 1795869544892,
+        "previousHash": "0000796111c8cb11f4c3cd5c560de69304479411c3f0350d50fdd403d286eb5a",
+        "nonce": 18086,
+        "difficulty": 4,
+        "hash": "0000efe3ab58b08589ded4aac00a6940309dd08a5ec88750f63d1363805ad9c5",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3567,
+        "timestamp": 1795869665170,
+        "previousHash": "0000efe3ab58b08589ded4aac00a6940309dd08a5ec88750f63d1363805ad9c5",
+        "nonce": 28366,
+        "difficulty": 4,
+        "hash": "00005c2ffb062318e42ac0a40b4b687b41ff110c53da64349ebee9eec9a563e5",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3568,
+        "timestamp": 1795869785528,
+        "previousHash": "00005c2ffb062318e42ac0a40b4b687b41ff110c53da64349ebee9eec9a563e5",
+        "nonce": 59124,
+        "difficulty": 4,
+        "hash": "0000155c1cfcc069bf4890eac75c179ba779abb69f4eb305033db2c51b9eae69",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3569,
+        "timestamp": 1795869906050,
+        "previousHash": "0000155c1cfcc069bf4890eac75c179ba779abb69f4eb305033db2c51b9eae69",
+        "nonce": 282562,
+        "difficulty": 4,
+        "hash": "000046c7e75c931e685f196e524a5acf5f20bcef2186d5eda81aa2932127e796",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3570,
+        "timestamp": 1795870028106,
+        "previousHash": "000046c7e75c931e685f196e524a5acf5f20bcef2186d5eda81aa2932127e796",
+        "nonce": 54830,
+        "difficulty": 4,
+        "hash": "00001f480752cab8d5592ba6625c9224548d6f6540d25a5c2367754641acfb1b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3571,
+        "timestamp": 1795870148550,
+        "previousHash": "00001f480752cab8d5592ba6625c9224548d6f6540d25a5c2367754641acfb1b",
+        "nonce": 4596,
+        "difficulty": 4,
+        "hash": "00002c77475e10b5b98db38838f5a4beafeb3febf25ab47af5babf0b112510ca",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3572,
+        "timestamp": 1795870268698,
+        "previousHash": "00002c77475e10b5b98db38838f5a4beafeb3febf25ab47af5babf0b112510ca",
+        "nonce": 4892,
+        "difficulty": 4,
+        "hash": "00009d61d3abb5f33912b16f2d975b45d132f4a2aff59be35aae2bbff7d55062",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3573,
+        "timestamp": 1795870388852,
+        "previousHash": "00009d61d3abb5f33912b16f2d975b45d132f4a2aff59be35aae2bbff7d55062",
+        "nonce": 21159,
+        "difficulty": 4,
+        "hash": "000051a235708670bc26651395393bc6df1ad724376ab94e94b4ad709413763b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3574,
+        "timestamp": 1795870509133,
+        "previousHash": "000051a235708670bc26651395393bc6df1ad724376ab94e94b4ad709413763b",
+        "nonce": 19748,
+        "difficulty": 4,
+        "hash": "000068a72f4031a11c68a8cf2662138c7505a6ac76b4a70dd069184d42f4cc6d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3575,
+        "timestamp": 1795870629429,
+        "previousHash": "000068a72f4031a11c68a8cf2662138c7505a6ac76b4a70dd069184d42f4cc6d",
+        "nonce": 442765,
+        "difficulty": 4,
+        "hash": "000016c06d27e90bf0651d3e3a71eef0ba9a503508f3e92b67b420cf0faccdf9",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3576,
+        "timestamp": 1795870752710,
+        "previousHash": "000016c06d27e90bf0651d3e3a71eef0ba9a503508f3e92b67b420cf0faccdf9",
+        "nonce": 58363,
+        "difficulty": 4,
+        "hash": "000090da244df3060612903295884c61b339723254199749fe89c8ca6046c8b7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3577,
+        "timestamp": 1795870873222,
+        "previousHash": "000090da244df3060612903295884c61b339723254199749fe89c8ca6046c8b7",
+        "nonce": 31370,
+        "difficulty": 4,
+        "hash": "0000fdf12ae197e7b69b33455552be730b59f1e8aeec7b8d86baeee8555aa277",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3578,
+        "timestamp": 1795870993600,
+        "previousHash": "0000fdf12ae197e7b69b33455552be730b59f1e8aeec7b8d86baeee8555aa277",
+        "nonce": 1029,
+        "difficulty": 4,
+        "hash": "00001810eea714776e6a463a931e5fe11ccd19fd1068e6ee6297d9c19ad446a1",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3579,
+        "timestamp": 1795871113727,
+        "previousHash": "00001810eea714776e6a463a931e5fe11ccd19fd1068e6ee6297d9c19ad446a1",
+        "nonce": 70608,
+        "difficulty": 4,
+        "hash": "0000c84b51620cfbc084801cd847d95835ee935b0ed093a5a78a7b875a70b2f4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3580,
+        "timestamp": 1795871234363,
+        "previousHash": "0000c84b51620cfbc084801cd847d95835ee935b0ed093a5a78a7b875a70b2f4",
+        "nonce": 81160,
+        "difficulty": 4,
+        "hash": "0000eadccf4dd10796e8959139358a0f018096805122ae3cc09bb9d50a6b1588",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3581,
+        "timestamp": 1795871355150,
+        "previousHash": "0000eadccf4dd10796e8959139358a0f018096805122ae3cc09bb9d50a6b1588",
+        "nonce": 288726,
+        "difficulty": 4,
+        "hash": "00002ad29ab4e246829471f7e187f91be110f8cf5a937570804f5f7d7d9ea13e",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3582,
+        "timestamp": 1795871477582,
+        "previousHash": "00002ad29ab4e246829471f7e187f91be110f8cf5a937570804f5f7d7d9ea13e",
+        "nonce": 37591,
+        "difficulty": 4,
+        "hash": "00004e46c027ac6864c91ca82ad45b1b35dd244a860a955bb4b3d051b79d44f6",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3583,
+        "timestamp": 1795871598004,
+        "previousHash": "00004e46c027ac6864c91ca82ad45b1b35dd244a860a955bb4b3d051b79d44f6",
+        "nonce": 51634,
+        "difficulty": 4,
+        "hash": "0000e0d348ac92bff4858f907141f40e11fa06157cf6f3a1d4c475987dec0820",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3584,
+        "timestamp": 1795871718544,
+        "previousHash": "0000e0d348ac92bff4858f907141f40e11fa06157cf6f3a1d4c475987dec0820",
+        "nonce": 48504,
+        "difficulty": 4,
+        "hash": "0000b1b3153a28638fc6eae6caf24cfde7ecd049f712ab4cba7013326f606625",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3585,
+        "timestamp": 1795871839028,
+        "previousHash": "0000b1b3153a28638fc6eae6caf24cfde7ecd049f712ab4cba7013326f606625",
+        "nonce": 49863,
+        "difficulty": 4,
+        "hash": "0000561f20126e59a8ec8e7fe7a020c61fb8705d5bef94a8cc2f0c04d2034f5b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3586,
+        "timestamp": 1795871959531,
+        "previousHash": "0000561f20126e59a8ec8e7fe7a020c61fb8705d5bef94a8cc2f0c04d2034f5b",
+        "nonce": 105752,
+        "difficulty": 4,
+        "hash": "0000bcb93cf26afcd196f512d538a2b6f2961751a10952bd8606a2964d7b61a6",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3587,
+        "timestamp": 1795872080479,
+        "previousHash": "0000bcb93cf26afcd196f512d538a2b6f2961751a10952bd8606a2964d7b61a6",
+        "nonce": 86763,
+        "difficulty": 4,
+        "hash": "0000cbf11842fdcaa3841911d0d110b2bc18d3d08a1b9d2928ebb94c9aea5340",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3588,
+        "timestamp": 1795872201250,
+        "previousHash": "0000cbf11842fdcaa3841911d0d110b2bc18d3d08a1b9d2928ebb94c9aea5340",
+        "nonce": 4810,
+        "difficulty": 4,
+        "hash": "000081c6f99beeb1015f58d625e230d4b2345dfd8fdfc5b082b14a32789b3b26",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3589,
+        "timestamp": 1795872321410,
+        "previousHash": "000081c6f99beeb1015f58d625e230d4b2345dfd8fdfc5b082b14a32789b3b26",
+        "nonce": 16795,
+        "difficulty": 4,
+        "hash": "0000f9f569f0715c01bf52f1b8634763d26682bc089788e5821cfad18f78d6dd",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3590,
+        "timestamp": 1795872441680,
+        "previousHash": "0000f9f569f0715c01bf52f1b8634763d26682bc089788e5821cfad18f78d6dd",
+        "nonce": 55799,
+        "difficulty": 4,
+        "hash": "00002620415f93fb48b44b7d9f1b1fdabd3b30c63de66ea7675e73b720f6eabf",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3591,
+        "timestamp": 1795872562237,
+        "previousHash": "00002620415f93fb48b44b7d9f1b1fdabd3b30c63de66ea7675e73b720f6eabf",
+        "nonce": 4019,
+        "difficulty": 4,
+        "hash": "00000860c7fcda4074398e7f56815d434aff58a5cb98b16fe808546ae3246137",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3592,
+        "timestamp": 1795872682384,
+        "previousHash": "00000860c7fcda4074398e7f56815d434aff58a5cb98b16fe808546ae3246137",
+        "nonce": 47568,
+        "difficulty": 4,
+        "hash": "000078a281e136b95f181267ac508a6a54b3273177ae56a660b1bb26d1f0d150",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3593,
+        "timestamp": 1795872802947,
+        "previousHash": "000078a281e136b95f181267ac508a6a54b3273177ae56a660b1bb26d1f0d150",
+        "nonce": 13798,
+        "difficulty": 4,
+        "hash": "0000508d7ff1d6ff14cce980d1192517b27214343f057bd02bf21128ce422ebb",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3594,
+        "timestamp": 1795872923128,
+        "previousHash": "0000508d7ff1d6ff14cce980d1192517b27214343f057bd02bf21128ce422ebb",
+        "nonce": 65622,
+        "difficulty": 4,
+        "hash": "0000deab26a1db441c6cc1e998a64aeda680fd3861b1f0689a9da2d1a47e2468",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3595,
+        "timestamp": 1795873043737,
+        "previousHash": "0000deab26a1db441c6cc1e998a64aeda680fd3861b1f0689a9da2d1a47e2468",
+        "nonce": 10551,
+        "difficulty": 4,
+        "hash": "0000279bae5dc605496905f37fd123f1213c875e38a9224855919f86e645068d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3596,
+        "timestamp": 1795873163936,
+        "previousHash": "0000279bae5dc605496905f37fd123f1213c875e38a9224855919f86e645068d",
+        "nonce": 24744,
+        "difficulty": 4,
+        "hash": "00001db2d655f4fa21479736cb0780b0b7a37f65163999ba94a5cbf04291f7a0",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3597,
+        "timestamp": 1795873284239,
+        "previousHash": "00001db2d655f4fa21479736cb0780b0b7a37f65163999ba94a5cbf04291f7a0",
+        "nonce": 269926,
+        "difficulty": 4,
+        "hash": "00009355d4e8155b1deef6ae9189d1ff4b25a989fed925e87f4ef9613bbf6c4b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3598,
+        "timestamp": 1795873406278,
+        "previousHash": "00009355d4e8155b1deef6ae9189d1ff4b25a989fed925e87f4ef9613bbf6c4b",
+        "nonce": 113968,
+        "difficulty": 4,
+        "hash": "0000e00f683530c4d59c1d256cc511f6246cc80ba7647fdd43a5d98b119d4860",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3599,
+        "timestamp": 1795873527362,
+        "previousHash": "0000e00f683530c4d59c1d256cc511f6246cc80ba7647fdd43a5d98b119d4860",
+        "nonce": 62914,
+        "difficulty": 4,
+        "hash": "00006b31a19eb43c5db279f5a32be4562c922cb7913266e706f556566605dbe5",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3600,
+        "timestamp": 1795873647925,
+        "previousHash": "00006b31a19eb43c5db279f5a32be4562c922cb7913266e706f556566605dbe5",
+        "nonce": 419884,
+        "difficulty": 4,
+        "hash": "000078477e40e414a00d0fc400ac93ec7b00bd7077f2af660885fc19fc9ccfd2",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3601,
+        "timestamp": 1795873770953,
+        "previousHash": "000078477e40e414a00d0fc400ac93ec7b00bd7077f2af660885fc19fc9ccfd2",
+        "nonce": 92488,
+        "difficulty": 4,
+        "hash": "00007a7b11cf8d69f1924e0c0b8f96e2fbf87388bbbe9b399e7da90765a5ef8b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3602,
+        "timestamp": 1795873891682,
+        "previousHash": "00007a7b11cf8d69f1924e0c0b8f96e2fbf87388bbbe9b399e7da90765a5ef8b",
+        "nonce": 17183,
+        "difficulty": 4,
+        "hash": "00007e8c06f82be62884304139882e2cfa36c71ede48f985fa52dd961721468b",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3603,
+        "timestamp": 1795874011946,
+        "previousHash": "00007e8c06f82be62884304139882e2cfa36c71ede48f985fa52dd961721468b",
+        "nonce": 5954,
+        "difficulty": 4,
+        "hash": "0000729cf406df4acdd96c0a8581c543e3335143b3bd71a0669acdb1a286d244",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3604,
+        "timestamp": 1795874132114,
+        "previousHash": "0000729cf406df4acdd96c0a8581c543e3335143b3bd71a0669acdb1a286d244",
+        "nonce": 178860,
+        "difficulty": 4,
+        "hash": "0000a916dc6acb44c413e2208578f5a78d94c92ed15b49ca40d647befb21c142",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3605,
+        "timestamp": 1795874253508,
+        "previousHash": "0000a916dc6acb44c413e2208578f5a78d94c92ed15b49ca40d647befb21c142",
+        "nonce": 279149,
+        "difficulty": 4,
+        "hash": "00004e18fa2821b5f4f53335612d877a78233cd56ca0908286f5c82e6c872374",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3606,
+        "timestamp": 1795874375534,
+        "previousHash": "00004e18fa2821b5f4f53335612d877a78233cd56ca0908286f5c82e6c872374",
+        "nonce": 14843,
+        "difficulty": 4,
+        "hash": "0000cb7d42d755ebabfb2a7f1713659ff3d0ccaa9b310176a44e65d0ff24bb34",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3607,
+        "timestamp": 1795874495758,
+        "previousHash": "0000cb7d42d755ebabfb2a7f1713659ff3d0ccaa9b310176a44e65d0ff24bb34",
+        "nonce": 133296,
+        "difficulty": 4,
+        "hash": "0000412589dd62c3c4f7baf250eaf0313b8ae86e68d78c7c0e103a5dc24b1fa5",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3608,
+        "timestamp": 1795874616869,
+        "previousHash": "0000412589dd62c3c4f7baf250eaf0313b8ae86e68d78c7c0e103a5dc24b1fa5",
+        "nonce": 157212,
+        "difficulty": 4,
+        "hash": "000088839b0e47389ea360369174cbc310691682b3ecfd8a0685328eea0dc18c",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3609,
+        "timestamp": 1795874738118,
+        "previousHash": "000088839b0e47389ea360369174cbc310691682b3ecfd8a0685328eea0dc18c",
+        "nonce": 110110,
+        "difficulty": 4,
+        "hash": "00008b71e5b230df478d5d9587e392f841cdbdd67151e931188005a1247fc259",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3610,
+        "timestamp": 1795874859087,
+        "previousHash": "00008b71e5b230df478d5d9587e392f841cdbdd67151e931188005a1247fc259",
+        "nonce": 65681,
+        "difficulty": 4,
+        "hash": "00001ba50264098fae0232a1934a9b9e6bd337cb96aa0ca058edc035b37a6a31",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3611,
+        "timestamp": 1795874979654,
+        "previousHash": "00001ba50264098fae0232a1934a9b9e6bd337cb96aa0ca058edc035b37a6a31",
+        "nonce": 164477,
+        "difficulty": 4,
+        "hash": "0000e88ffe077746c01237a510ee773fbf3f4626cd28cc7eb73989fb045d26cd",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3612,
+        "timestamp": 1795875101000,
+        "previousHash": "0000e88ffe077746c01237a510ee773fbf3f4626cd28cc7eb73989fb045d26cd",
+        "nonce": 26146,
+        "difficulty": 4,
+        "hash": "00005022691046ec2995b9156b41f028477fa40a507faf789cacca07c72593b4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3613,
+        "timestamp": 1795875221338,
+        "previousHash": "00005022691046ec2995b9156b41f028477fa40a507faf789cacca07c72593b4",
+        "nonce": 130663,
+        "difficulty": 4,
+        "hash": "0000e8091fe32590d32d67ef73c240fdbb62d2c8982d804c049361d6cce03fb4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3614,
+        "timestamp": 1795875342365,
+        "previousHash": "0000e8091fe32590d32d67ef73c240fdbb62d2c8982d804c049361d6cce03fb4",
+        "nonce": 23188,
+        "difficulty": 4,
+        "hash": "0000ce6c9a805814212150eef1b6d0cf4c5c39bccdb25840a002eac32c16482a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3615,
+        "timestamp": 1795875462723,
+        "previousHash": "0000ce6c9a805814212150eef1b6d0cf4c5c39bccdb25840a002eac32c16482a",
+        "nonce": 40982,
+        "difficulty": 4,
+        "hash": "0000b58916cb3f9366e22a6068f21388cf126144ece331b2a9c0b8de11e0d5cc",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3616,
+        "timestamp": 1795875583183,
+        "previousHash": "0000b58916cb3f9366e22a6068f21388cf126144ece331b2a9c0b8de11e0d5cc",
+        "nonce": 7412,
+        "difficulty": 4,
+        "hash": "0000da26191a8c0caa730020dfd2ec69b36c9549fe3fb456076eaf97a8b6cee0",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3617,
+        "timestamp": 1795875703372,
+        "previousHash": "0000da26191a8c0caa730020dfd2ec69b36c9549fe3fb456076eaf97a8b6cee0",
+        "nonce": 94211,
+        "difficulty": 4,
+        "hash": "000048a351e79afc90685e7842730b6f272a0fc53ed5e947a9b1c6979a0b7304",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3618,
+        "timestamp": 1795875824135,
+        "previousHash": "000048a351e79afc90685e7842730b6f272a0fc53ed5e947a9b1c6979a0b7304",
+        "nonce": 124989,
+        "difficulty": 4,
+        "hash": "00008c9986f63cad6e240ad1289c832b17519a6323dd39fc97dff263ddec8aef",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3619,
+        "timestamp": 1795875945167,
+        "previousHash": "00008c9986f63cad6e240ad1289c832b17519a6323dd39fc97dff263ddec8aef",
+        "nonce": 47157,
+        "difficulty": 4,
+        "hash": "00005a048e6312c1e12d98acb96edaaa789a1207aa78a1728d83cbc31f0d852a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3620,
+        "timestamp": 1795876065656,
+        "previousHash": "00005a048e6312c1e12d98acb96edaaa789a1207aa78a1728d83cbc31f0d852a",
+        "nonce": 13674,
+        "difficulty": 4,
+        "hash": "00000380112245d68380ea4432bb0368946af64d179c3eb703dc16f67cfad166",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3621,
+        "timestamp": 1795876185887,
+        "previousHash": "00000380112245d68380ea4432bb0368946af64d179c3eb703dc16f67cfad166",
+        "nonce": 70926,
+        "difficulty": 4,
+        "hash": "00004b8c943cbe1ad95c4f839805a648fb56768fc52036ce688b4db23fc6c419",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3622,
+        "timestamp": 1795876306438,
+        "previousHash": "00004b8c943cbe1ad95c4f839805a648fb56768fc52036ce688b4db23fc6c419",
+        "nonce": 228441,
+        "difficulty": 4,
+        "hash": "000089cece23e53ebb547bfa914eea8731b3f2ae221126d5013e4e0feeda70ba",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3623,
+        "timestamp": 1795876428270,
+        "previousHash": "000089cece23e53ebb547bfa914eea8731b3f2ae221126d5013e4e0feeda70ba",
+        "nonce": 106642,
+        "difficulty": 4,
+        "hash": "0000a7caf4226abe64ea3906fa1f8c7d946ecc57fba4f879383e169b73bd3c85",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3624,
+        "timestamp": 1795876549203,
+        "previousHash": "0000a7caf4226abe64ea3906fa1f8c7d946ecc57fba4f879383e169b73bd3c85",
+        "nonce": 2879,
+        "difficulty": 4,
+        "hash": "00002850b2d9c670aa90412477f57454682d9187d99b845e6dded9799af8b7ee",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3625,
+        "timestamp": 1795876669348,
+        "previousHash": "00002850b2d9c670aa90412477f57454682d9187d99b845e6dded9799af8b7ee",
+        "nonce": 10822,
+        "difficulty": 4,
+        "hash": "00008968be7a727e039bf73243a2e4cb6eb7cadd9ba7bbe709662e0c615fbcee",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3626,
+        "timestamp": 1795876789559,
+        "previousHash": "00008968be7a727e039bf73243a2e4cb6eb7cadd9ba7bbe709662e0c615fbcee",
+        "nonce": 127885,
+        "difficulty": 4,
+        "hash": "00009095d7b4d2dfc19cf132613e8c7f171b2f2bcadad126663a05a4460586cf",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3627,
+        "timestamp": 1795876910609,
+        "previousHash": "00009095d7b4d2dfc19cf132613e8c7f171b2f2bcadad126663a05a4460586cf",
+        "nonce": 139645,
+        "difficulty": 4,
+        "hash": "00008bdef979e6195f69b8320f981d82fc78ffd3d57a86e72a3bbc9ff57cccfb",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3628,
+        "timestamp": 1795877031729,
+        "previousHash": "00008bdef979e6195f69b8320f981d82fc78ffd3d57a86e72a3bbc9ff57cccfb",
+        "nonce": 93053,
+        "difficulty": 4,
+        "hash": "0000c7e7b5bcb02c477604c0a32fd67fde13b278133f301c2557ea6b94bce4c1",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3629,
+        "timestamp": 1795877152533,
+        "previousHash": "0000c7e7b5bcb02c477604c0a32fd67fde13b278133f301c2557ea6b94bce4c1",
+        "nonce": 14614,
+        "difficulty": 4,
+        "hash": "00005b3d752c8cdc98e6815d91df153b2766021226745772a30f6b3dae86280d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3630,
+        "timestamp": 1795877272770,
+        "previousHash": "00005b3d752c8cdc98e6815d91df153b2766021226745772a30f6b3dae86280d",
+        "nonce": 29628,
+        "difficulty": 4,
+        "hash": "00005ee11e047d4da32060d9a6fffd13bab6d5f2c5ad99cbce2216dafbf924b6",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3631,
+        "timestamp": 1795877393110,
+        "previousHash": "00005ee11e047d4da32060d9a6fffd13bab6d5f2c5ad99cbce2216dafbf924b6",
+        "nonce": 190970,
+        "difficulty": 4,
+        "hash": "00006b56e0d9a6be3185bdbc31b03658e06cb5d3c6db2201aa47ade322805ce7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3632,
+        "timestamp": 1795877514619,
+        "previousHash": "00006b56e0d9a6be3185bdbc31b03658e06cb5d3c6db2201aa47ade322805ce7",
+        "nonce": 82907,
+        "difficulty": 4,
+        "hash": "0000e7fd64ce4a4e41b00873b49c8c5d1f41e6a1a5ade1345176c62fda3c5190",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3633,
+        "timestamp": 1795877635400,
+        "previousHash": "0000e7fd64ce4a4e41b00873b49c8c5d1f41e6a1a5ade1345176c62fda3c5190",
+        "nonce": 35210,
+        "difficulty": 4,
+        "hash": "0000abdf70efae0a9beefea58a369e2915f360c682972acd9efeba284afea9b4",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3634,
+        "timestamp": 1795877755814,
+        "previousHash": "0000abdf70efae0a9beefea58a369e2915f360c682972acd9efeba284afea9b4",
+        "nonce": 147616,
+        "difficulty": 4,
+        "hash": "00009a5581083fae77f0e38170913026a495e692f42ee23ae154dd53514ca626",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3635,
+        "timestamp": 1795877877071,
+        "previousHash": "00009a5581083fae77f0e38170913026a495e692f42ee23ae154dd53514ca626",
+        "nonce": 88293,
+        "difficulty": 4,
+        "hash": "00006b8e1357bf0555cc518535af7ab74545c0b294bf6435de5280d7c252336d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3636,
+        "timestamp": 1795877997898,
+        "previousHash": "00006b8e1357bf0555cc518535af7ab74545c0b294bf6435de5280d7c252336d",
+        "nonce": 103016,
+        "difficulty": 4,
+        "hash": "00003bd022a79fb2ea986df5929f4d7a551cba6d1a109ac7b6f10a7d8891c2e0",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3637,
+        "timestamp": 1795878118781,
+        "previousHash": "00003bd022a79fb2ea986df5929f4d7a551cba6d1a109ac7b6f10a7d8891c2e0",
+        "nonce": 47183,
+        "difficulty": 4,
+        "hash": "000087ff10bda772350efd4609da817e1807d794b26f501434558d5a766b9167",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3638,
+        "timestamp": 1795878239174,
+        "previousHash": "000087ff10bda772350efd4609da817e1807d794b26f501434558d5a766b9167",
+        "nonce": 76300,
+        "difficulty": 4,
+        "hash": "0000b4fa042ca8c2bd4bca9c23d573492abdefbccd3dbd84abfbec53e25bb740",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3639,
+        "timestamp": 1795878359949,
+        "previousHash": "0000b4fa042ca8c2bd4bca9c23d573492abdefbccd3dbd84abfbec53e25bb740",
+        "nonce": 123803,
+        "difficulty": 4,
+        "hash": "000011eab95e6c46a51493956e625111fc156d01759422ecaf8aa59379eeb770",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3640,
+        "timestamp": 1795878481048,
+        "previousHash": "000011eab95e6c46a51493956e625111fc156d01759422ecaf8aa59379eeb770",
+        "nonce": 29778,
+        "difficulty": 4,
+        "hash": "00001866a5c509c41d7e8e66bc0db43e009d53fd16f42f7af6a43d756bb9881e",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3641,
+        "timestamp": 1795878601408,
+        "previousHash": "00001866a5c509c41d7e8e66bc0db43e009d53fd16f42f7af6a43d756bb9881e",
+        "nonce": 127505,
+        "difficulty": 4,
+        "hash": "0000e92fdde159d31a4770a330e1155ec3ceefd8b31861fe39cbaaf7f2424f90",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3642,
+        "timestamp": 1795878722465,
+        "previousHash": "0000e92fdde159d31a4770a330e1155ec3ceefd8b31861fe39cbaaf7f2424f90",
+        "nonce": 59530,
+        "difficulty": 4,
+        "hash": "0000949e29160332755215cf1f898f4164f3066b19a766ab5ee760c867fe8e5f",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3643,
+        "timestamp": 1795878843038,
+        "previousHash": "0000949e29160332755215cf1f898f4164f3066b19a766ab5ee760c867fe8e5f",
+        "nonce": 95449,
+        "difficulty": 4,
+        "hash": "0000f3cad555d26fabfe61a14e46791ae94743b6fe32c616ae3d145f61b8a0f6",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3644,
+        "timestamp": 1795878963868,
+        "previousHash": "0000f3cad555d26fabfe61a14e46791ae94743b6fe32c616ae3d145f61b8a0f6",
+        "nonce": 74432,
+        "difficulty": 4,
+        "hash": "0000097a2ab4265a83a8826bbfbdca482827ffa25dd34c2acbdc8f53dc52199d",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3645,
+        "timestamp": 1795879084560,
+        "previousHash": "0000097a2ab4265a83a8826bbfbdca482827ffa25dd34c2acbdc8f53dc52199d",
+        "nonce": 72007,
+        "difficulty": 4,
+        "hash": "0000d172d218f1b9548bcf7a2f2e0b0fc67e319a681b727b7615810251e85a12",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3646,
+        "timestamp": 1795879205234,
+        "previousHash": "0000d172d218f1b9548bcf7a2f2e0b0fc67e319a681b727b7615810251e85a12",
+        "nonce": 37916,
+        "difficulty": 4,
+        "hash": "00007e6c83d3cd14257efcd57a771e904e909d2ce488a5507ec2db1dad5e28b6",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3647,
+        "timestamp": 1795879325638,
+        "previousHash": "00007e6c83d3cd14257efcd57a771e904e909d2ce488a5507ec2db1dad5e28b6",
+        "nonce": 939,
+        "difficulty": 4,
+        "hash": "000067e7d30e8e7844cbe9f6c6df5fa8720c1c24f003979dcd91fef97f65cbcd",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3648,
+        "timestamp": 1795879445761,
+        "previousHash": "000067e7d30e8e7844cbe9f6c6df5fa8720c1c24f003979dcd91fef97f65cbcd",
+        "nonce": 68117,
+        "difficulty": 4,
+        "hash": "0000b5ad40fdee013285da54019d86b270811606491a5a236178071335688214",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3649,
+        "timestamp": 1795879566390,
+        "previousHash": "0000b5ad40fdee013285da54019d86b270811606491a5a236178071335688214",
+        "nonce": 44720,
+        "difficulty": 4,
+        "hash": "00001352b7aa3e5fb62f94a3a0ba90d99a4b746b67f4ffed01e600f4d02cc318",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3650,
+        "timestamp": 1795879686846,
+        "previousHash": "00001352b7aa3e5fb62f94a3a0ba90d99a4b746b67f4ffed01e600f4d02cc318",
+        "nonce": 97574,
+        "difficulty": 4,
+        "hash": "000072677f9734eb45b438c7367ca0cab3bd4ced6eda4680b1371cf67ebcf255",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3651,
+        "timestamp": 1795879807751,
+        "previousHash": "000072677f9734eb45b438c7367ca0cab3bd4ced6eda4680b1371cf67ebcf255",
+        "nonce": 104968,
+        "difficulty": 4,
+        "hash": "0000641faec25cddf228d8f28418b019c4992491821c2015c38ab229afe6a719",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3652,
+        "timestamp": 1795879928761,
+        "previousHash": "0000641faec25cddf228d8f28418b019c4992491821c2015c38ab229afe6a719",
+        "nonce": 104174,
+        "difficulty": 4,
+        "hash": "00008f5bb0cdb23d3b10abfd4d7e17beadc40916d836484e02772fe742802f24",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3653,
+        "timestamp": 1795880049606,
+        "previousHash": "00008f5bb0cdb23d3b10abfd4d7e17beadc40916d836484e02772fe742802f24",
+        "nonce": 62636,
+        "difficulty": 4,
+        "hash": "0000d09e77b996db24eb765a5478d90f14db2a382bb05813118570e46c19a244",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3654,
+        "timestamp": 1795880170250,
+        "previousHash": "0000d09e77b996db24eb765a5478d90f14db2a382bb05813118570e46c19a244",
+        "nonce": 122080,
+        "difficulty": 4,
+        "hash": "000007d5e66e95160ed62a47cdf8e9616c3e4050d8b5864543318b5424bee847",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3655,
+        "timestamp": 1795880291467,
+        "previousHash": "000007d5e66e95160ed62a47cdf8e9616c3e4050d8b5864543318b5424bee847",
+        "nonce": 11615,
+        "difficulty": 4,
+        "hash": "0000950d232461f458b83fe450d75a1c59a0a53bfb248db41601bf244f585910",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3656,
+        "timestamp": 1795880411682,
+        "previousHash": "0000950d232461f458b83fe450d75a1c59a0a53bfb248db41601bf244f585910",
+        "nonce": 36982,
+        "difficulty": 4,
+        "hash": "00000efab511ccc65ce02e3e9f5a7ba86b899835dcde511a837fcc8914c2b226",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3657,
+        "timestamp": 1795880532102,
+        "previousHash": "00000efab511ccc65ce02e3e9f5a7ba86b899835dcde511a837fcc8914c2b226",
+        "nonce": 2978,
+        "difficulty": 4,
+        "hash": "0000c5ce81ab7f6515d9920571f6d49e6bb9de70d6f48b597e5dc9daa0bcfbe9",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3658,
+        "timestamp": 1795880652243,
+        "previousHash": "0000c5ce81ab7f6515d9920571f6d49e6bb9de70d6f48b597e5dc9daa0bcfbe9",
+        "nonce": 74248,
+        "difficulty": 4,
+        "hash": "0000deb8db2c076be2b4b4ca51c41a3c1b01192835eb3d8e9a20f0f0957b7526",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3659,
+        "timestamp": 1795880772914,
+        "previousHash": "0000deb8db2c076be2b4b4ca51c41a3c1b01192835eb3d8e9a20f0f0957b7526",
+        "nonce": 21023,
+        "difficulty": 4,
+        "hash": "0000a2a82cf5d83fb5f83f1e0e5238850a70270de898e246fc5eca6afdcef7e8",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3660,
+        "timestamp": 1795880893207,
+        "previousHash": "0000a2a82cf5d83fb5f83f1e0e5238850a70270de898e246fc5eca6afdcef7e8",
+        "nonce": 8988,
+        "difficulty": 4,
+        "hash": "000046453400a7678fcc5e8ffeead7a4eb1edf22cc1e9dcf620d1a2abd731be5",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3661,
+        "timestamp": 1795881013420,
+        "previousHash": "000046453400a7678fcc5e8ffeead7a4eb1edf22cc1e9dcf620d1a2abd731be5",
+        "nonce": 53614,
+        "difficulty": 4,
+        "hash": "00000847800908415b947851376a9fdeb17413be714536e1bd1c3d1ddc042ba3",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3662,
+        "timestamp": 1795881134022,
+        "previousHash": "00000847800908415b947851376a9fdeb17413be714536e1bd1c3d1ddc042ba3",
+        "nonce": 162361,
+        "difficulty": 4,
+        "hash": "0000d0387e96c8ed4e7f17660466fb01f553e5b356908aea90971951189badd8",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3663,
+        "timestamp": 1795881255355,
+        "previousHash": "0000d0387e96c8ed4e7f17660466fb01f553e5b356908aea90971951189badd8",
+        "nonce": 90014,
+        "difficulty": 4,
+        "hash": "00008323ec7720eb2ce6d504552277fc9d582265ce041e9ea6bb8b714ff1c75a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3664,
+        "timestamp": 1795881376153,
+        "previousHash": "00008323ec7720eb2ce6d504552277fc9d582265ce041e9ea6bb8b714ff1c75a",
+        "nonce": 82735,
+        "difficulty": 4,
+        "hash": "0000d908ba8c0d683682e00bf0369ec0d05b96cd7e7f3706f37b64045829ab98",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3665,
+        "timestamp": 1795881497079,
+        "previousHash": "0000d908ba8c0d683682e00bf0369ec0d05b96cd7e7f3706f37b64045829ab98",
+        "nonce": 37766,
+        "difficulty": 4,
+        "hash": "0000470127fa0006a91a7e029984da318b3531f3a19ee46193abc338cb0a4b86",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3666,
+        "timestamp": 1795881617489,
+        "previousHash": "0000470127fa0006a91a7e029984da318b3531f3a19ee46193abc338cb0a4b86",
+        "nonce": 21306,
+        "difficulty": 4,
+        "hash": "000076f424426b752e1242300df9a9ca50021e8ef8c1b813bfbb17f60f39670a",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 3667,
+        "timestamp": 1795881737776,
+        "previousHash": "000076f424426b752e1242300df9a9ca50021e8ef8c1b813bfbb17f60f39670a",
+        "nonce": 22465,
+        "difficulty": 4,
+        "hash": "00002021c0188f4916281f0e5abc05f871a793d6f85cfcb8814304b328a25ab1",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
     }
 ]
