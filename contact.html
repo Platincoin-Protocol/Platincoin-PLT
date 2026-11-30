@@ -375,5 +375,46 @@ document.addEventListener('click', function(){
   }
 })();
 </script>
+<script id="plt-nav-pages-fix">
+(function(){
+  function fixNavPages(){
+    var btn = document.getElementById('plt-menu-toggle');
+    var menu = document.getElementById('plt-dropdown-menu');
+    if (!btn || !menu) return;
+
+    var p = location.pathname.split('/').pop() || '';
+    var suf = '';
+    if (p.indexOf('-de.html') !== -1) suf = '-de';
+    else if (p.indexOf('-fr.html') !== -1) suf = '-fr';
+    else if (p.indexOf('-es.html') !== -1) suf = '-es';
+
+    if (suf) {
+      menu.querySelectorAll('a[href]').forEach(function(a){
+        var h = a.getAttribute('href');
+        if (h && h.match(/^(index|docs|contact|explorer|whitepaper)\.html$/)) {
+          a.setAttribute('href', h.replace('.html', suf + '.html'));
+        }
+      });
+    }
+
+    var cleanBtn = btn.cloneNode(true);
+    btn.parentNode.replaceChild(cleanBtn, btn);
+
+    cleanBtn.addEventListener('click', function(e){
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      var ld = document.getElementById('plt-lang-drop');
+      if (ld) ld.style.display = 'none';
+      var isOpen = (menu.style.display === 'block');
+      menu.style.display = isOpen ? 'none' : 'block';
+    });
+
+    menu.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){ menu.style.display = 'none'; });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fixNavPages);
+  else fixNavPages();
+})();
+</script>
 </body>
 </html>
