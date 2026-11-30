@@ -1,28 +1,27 @@
 {
-    "name": "Platincoin Official Token List",
-    "timestamp": "2026-11-30T16:00:00Z",
-    "version": {
-        "major": 1,
-        "minor": 0,
-        "patch": 0
-    },
-    "tags": {},
-    "logoURI": "https://platincoin-plt.org/blockchains/smartchain/assets/0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8/logo.png",
-    "keywords": [
-        "platincoin",
-        "plt",
-        "bep20",
-        "proof-of-work",
-        "defi"
-    ],
-    "tokens": [
-        {
-            "chainId": 56,
-            "address": "0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8",
-            "name": "Platincoin",
-            "symbol": "PLT",
-            "decimals": 18,
-            "logoURI": "https://platincoin-plt.org/blockchains/smartchain/assets/0xF34c49593E7a67Ec34CADADZ5c34e0B24d1d3Ac8/logo.png"
-        }
-    ]
+  "name": "Platincoin Official List",
+  "timestamp": "2026-11-30T16:19:14Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "https://platincoin-plt.org",
+  "keywords": [
+    "platincoin",
+    "plt",
+    "bep20",
+    "defi"
+  ],
+  "tokens": [
+    {
+      "name": "Platincoin",
+      "symbol": "PLT",
+      "address": "0xF34c49593E7a67Ec34CADAdb5c34e0B24d1d3Ac8",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://platincoin-plt.org"
+    }
+  ]
 }
