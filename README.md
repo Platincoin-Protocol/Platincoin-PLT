@@ -50,6 +50,8 @@
 * **Telegram Official Announcements:** [@PlatincoinPLT](https://t.me/PlatincoinPLT)
 * **Discord Community Server:** [Join Official Discord](https://discord.com/invite/nzSD7asHbE)
 * **Official Contact Email:** `info@platincoin-plt.org`
+* **Bitcointalk Official [ANN]:** [Platincoin ($PLT) Announcement Thread](https://bitcointalk.org)
+
 
 ---
 
