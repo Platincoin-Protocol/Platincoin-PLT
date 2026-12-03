@@ -52710,5 +52710,65 @@
             "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
             "ricompensa": 50
         }
+    },
+    {
+        "index": 4393,
+        "timestamp": 1796301903100,
+        "previousHash": "00001258ff2bb50c7d4727e32c3e9d4315cd20cbb0f8ac2faa3a3b87e7eedf58",
+        "nonce": 142192,
+        "difficulty": 4,
+        "hash": "0000cd54ca4582aedf36273fd4b79a5f281fb2a5af51a7ad41c142b7cf792cfb",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 4394,
+        "timestamp": 1796302024276,
+        "previousHash": "0000cd54ca4582aedf36273fd4b79a5f281fb2a5af51a7ad41c142b7cf792cfb",
+        "nonce": 80464,
+        "difficulty": 4,
+        "hash": "0000199d5793a60e397990c30f2eb392e5456cc25542b8f338d7387f662816d7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 4395,
+        "timestamp": 1796302144969,
+        "previousHash": "0000199d5793a60e397990c30f2eb392e5456cc25542b8f338d7387f662816d7",
+        "nonce": 20672,
+        "difficulty": 4,
+        "hash": "000022f11c8d72c75bd9ca2be4ffe999edf1d48f50746b1f4ab2f02c2728c119",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 4396,
+        "timestamp": 1796302265247,
+        "previousHash": "000022f11c8d72c75bd9ca2be4ffe999edf1d48f50746b1f4ab2f02c2728c119",
+        "nonce": 37332,
+        "difficulty": 4,
+        "hash": "00006d0ac14086d560bb3df6d39ec3797d48ecbf8041231aef1e43aaa0c0f8a7",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
+    },
+    {
+        "index": 4397,
+        "timestamp": 1796302385631,
+        "previousHash": "00006d0ac14086d560bb3df6d39ec3797d48ecbf8041231aef1e43aaa0c0f8a7",
+        "nonce": 29945,
+        "difficulty": 4,
+        "hash": "0000816b7d64d008f2e9d12005540e853e6e7e5d63f32dfd3d04176db98ece1f",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
     }
 ]
