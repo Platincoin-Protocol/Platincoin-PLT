@@ -331,5 +331,62 @@ document.addEventListener('click', function(){
   setTimeout(runUnifiedLang, 200);
 })();
 </script>
+
+<script>
+let liveChain = [];
+async function syncExplorer() {
+  try {
+    const res = await fetch("blockchain_data.json", { cache: "no-store" });
+    if (!res.ok) return;
+    liveChain = await res.json();
+    if (!Array.isArray(liveChain) || liveChain.length === 0) return;
+    const last = liveChain[liveChain.length - 1];
+    const height = last.index;
+    const mined = (height * 50).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const vals = document.querySelectorAll(".card .val");
+    if (vals[0]) vals[0].textContent = "#" + height;
+    if (vals[1]) vals[1].textContent = mined + " PLT";
+    const qInput = document.getElementById("q");
+    if (qInput) {
+      qInput.setAttribute("data-en", "Enter block height (1 - " + height + ")...");
+      qInput.setAttribute("data-it", "Inserisci blocco (1 - " + height + ")...");
+      qInput.placeholder = (localStorage.getItem("plt_lang") === "it" ? "Inserisci blocco (1 - " : "Enter block height (1 - ") + height + ")...";
+    }
+    const pill = document.querySelector(".pill");
+    if (pill) {
+      pill.setAttribute("data-en", "SYNCED #" + height);
+      pill.setAttribute("data-it", "SINCRONIZZATO #" + height);
+      pill.textContent = (localStorage.getItem("plt_lang") === "it" ? "SINCRONIZZATO #" : "SYNCED #") + height;
+    }
+    const tbody = document.getElementById("tb");
+    if (tbody) {
+      const recent = liveChain.slice(-15).reverse();
+      tbody.innerHTML = recent.map(b => {
+        const dt = new Date((b.timestamp > 1e12 ? b.timestamp : b.timestamp * 1000)).toISOString().substr(11, 8);
+        const h = b.hash || "";
+        const shortHash = h.length > 24 ? h.slice(0, 14) + "..." + h.slice(-8) : h;
+        const miner = (b.data && b.data.ricevente) ? "plt_" + b.data.ricevente.slice(0, 5) + "..." + b.data.ricevente.slice(-4) : "Genesis";
+        const rew = (b.data && b.data.ricompensa) ? "+" + Number(b.data.ricompensa).toFixed(2) + " PLT" : "+0.00 PLT";
+        return "<tr><td><span class=\"badge\">#" + b.index + "</span></td><td>" + dt + "</td><td class=\"mono\">" + shortHash + "</td><td><span class=\"nonce\">" + (b.nonce || 0) + "</span></td><td>⚡ 4</td><td class=\"mono\" style=\"color:#fbb024\">" + miner + "</td><td style=\"color:#10b981;font-weight:700\">" + rew + "</td></tr>";
+      }).join("");
+    }
+  } catch (e) {}
+}
+window.inspect = function() {
+  const n = parseInt(document.getElementById("q").value.replace("#", ""), 10);
+  const el = document.getElementById("res");
+  const b = liveChain.find(x => x.index === n);
+  if (b) {
+    const miner = (b.data && b.data.ricevente) ? "plt_" + b.data.ricevente.slice(0, 5) + "..." + b.data.ricevente.slice(-4) : "Genesis";
+    const rew = (b.data && b.data.ricompensa) ? Number(b.data.ricompensa).toFixed(2) : "0.00";
+    el.innerHTML = "<div style=\"padding:12px;border-radius:10px;background:#080d18;border:1px solid rgba(52,211,153,.35)\"><strong>Block #" + b.index + "</strong> • Miner: <span style=\"color:#fbf24\">" + miner + "</span> • <span class=\"sub\">+" + rew + " PLT</span><br><span class=\"mono\" style=\"font-size:12px\">SHA-256d: " + b.hash + "</span></div>";
+  } else {
+    el.innerHTML = "<span style=\"color:#fbf24\">Block not found (1 - " + (liveChain.length - 1) + ")</span>";
+  }
+};
+syncExplorer();
+setInterval(syncExplorer, 15000);
+</script>
+
 </body>
 </html>
