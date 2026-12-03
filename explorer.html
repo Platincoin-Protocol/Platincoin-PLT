@@ -362,10 +362,10 @@ async function syncExplorer() {
     if (tbody) {
       const recent = liveChain.slice(-15).reverse();
       tbody.innerHTML = recent.map(b => {
-        const dt = new Date((b.timestamp > 1e12 ? b.timestamp : b.timestamp * 1000)).toISOString().substr(11, 8);
+        const dt = new Date((b.timestamp > 1e12 ? b.timestamp : b.timestamp * 1000)).toLocaleTimeString("it-IT", { hour12: false });
         const h = b.hash || "";
         const shortHash = h.length > 24 ? h.slice(0, 14) + "..." + h.slice(-8) : h;
-        const miner = (b.data && b.data.ricevente) ? "plt_" + b.data.ricevente.slice(0, 5) + "..." + b.data.ricevente.slice(-4) : "Genesis";
+        const addr = (b.data && (b.data.ricevente || b.data.miner || b.data.wallet)) || b.miner || b.wallet || ""; const miner = addr ? (addr.startsWith("plt_") ? addr : "plt_" + addr.slice(0, 5) + "..." + addr.slice(-4)) : "Node #1";
         const rew = (b.data && b.data.ricompensa) ? "+" + Number(b.data.ricompensa).toFixed(2) + " PLT" : "+0.00 PLT";
         return "<tr><td><span class=\"badge\">#" + b.index + "</span></td><td>" + dt + "</td><td class=\"mono\">" + shortHash + "</td><td><span class=\"nonce\">" + (b.nonce || 0) + "</span></td><td>⚡ 4</td><td class=\"mono\" style=\"color:#fbb024\">" + miner + "</td><td style=\"color:#10b981;font-weight:700\">" + rew + "</td></tr>";
       }).join("");
