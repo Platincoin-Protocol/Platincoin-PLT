@@ -1,10 +1,4 @@
 
-const { exec } = require("child_process");
-fs.watchFile("blockchain_data.json", { interval: 5000 }, (curr, prev) => {
-  if (curr.mtime > prev.mtime) {
-    exec("git add blockchain_data.json wallet_1.json wallet_2.json && git commit -m \"Auto-sync mined block\" && git push", (err) => {
-      if (!err) console.log("🌐 Sito web sincronizzato su GitHub!");
-    });
   }
 });
 
@@ -171,4 +165,13 @@ rl.question("Digita 1 o 2 e premi Invio: ", (risposta) => {
     }
     rl.close();
     avviaNodo(scelta);
+});
+
+
+require("fs").watchFile("blockchain_data.json", { interval: 5000 }, (curr, prev) => {
+  if (curr.mtime > prev.mtime) {
+    require("child_process").exec("git add blockchain_data.json && git commit -m \"Auto-sync mined block\" && git push", (err) => {
+      if (!err) console.log("🌐 Sito web sincronizzato su GitHub!");
+    });
+  }
 });
