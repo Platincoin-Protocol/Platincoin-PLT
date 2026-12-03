@@ -1,7 +1,3 @@
-
-  }
-});
-
 const fs = require('fs');
 const crypto = require('crypto');
 const readline = require('readline');
