@@ -78678,5 +78678,17 @@
             "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
             "ricompensa": 50
         }
+    },
+    {
+        "index": 6557,
+        "timestamp": 1796562584461,
+        "previousHash": "0000488168b8010f81eb3f832249f9049936abb0ccbc34234beae44bc318a905",
+        "nonce": 66187,
+        "difficulty": 4,
+        "hash": "0000d53939778893b812501a9135a99f295326f89110cea3a6801b0e82c438f8",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
     }
 ]
