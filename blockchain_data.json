@@ -97602,5 +97602,17 @@
             "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
             "ricompensa": 50
         }
+    },
+    {
+        "index": 8134,
+        "timestamp": 1796752601565,
+        "previousHash": "0000626efbf02abbf767e364690611f277d4bfa3815c20b28e3263a232892f49",
+        "nonce": 29230,
+        "difficulty": 4,
+        "hash": "0000b734f0d634cf316e7852f423a2629a05f65ae47ea8fa41afd045e1dbd8fc",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
     }
 ]
