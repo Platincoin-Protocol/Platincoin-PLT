@@ -97434,5 +97434,17 @@
             "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
             "ricompensa": 50
         }
+    },
+    {
+        "index": 8120,
+        "timestamp": 1796750913102,
+        "previousHash": "0000cf638e35194d61e107e1f5411de3f9f89bfbee4349c007a06136921de37d",
+        "nonce": 62885,
+        "difficulty": 4,
+        "hash": "0000cec2ebb87f70738f5038bf4dd555ab95d5c60860e01f0ffe1a364412fe12",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
     }
 ]
