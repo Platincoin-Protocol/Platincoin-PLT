@@ -252018,5 +252018,17 @@
             "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
             "ricompensa": 50
         }
+    },
+    {
+        "index": 21002,
+        "timestamp": 1798303989878,
+        "previousHash": "0000974ff95409b0db154ffbe15f5c7737f704b29df54083a83378724b2e1cb9",
+        "nonce": 120061,
+        "difficulty": 4,
+        "hash": "00002a171594ac6f4157c908695945155bc713d26a6ce907719f568c22b13750",
+        "data": {
+            "miner": "0x57e9449F51c9841cc8112a46719231Dc82554E00",
+            "ricompensa": 50
+        }
     }
 ]
