@@ -93,7 +93,7 @@
 (function() {
   const btn = document.getElementById("plt-menu-toggle");
   const menu = document.getElementById("plt-dropdown-menu");
-  if (!btn | !menu) return;
+  if (!btn || !menu) return;
   btn.addEventListener("click", function(e) {
     e.stopPropagation();
     menu.style.display = menu.style.display === "block" ? "none" : "block";
@@ -153,19 +153,19 @@ try{if(typeof setContactLang==='function')setContactLang('en');}catch(e){}
 try{if(typeof setL==='function')setL('en');}catch(e){}
 window.switchLang = window.setDocsLang = window.setContactLang = window.setL = function(){};
 window.addEventListener('DOMContentLoaded', () => {
-  const menuBtn = document.getElementById('plt-menu-toggle') | document.querySelector('#plt-hamburger-bar > button');
-  const bar = document.getElementById('plt-hamburger-bar') | (menuBtn && menuBtn.parentElement);
+  const menuBtn = document.getElementById('plt-menu-toggle') || document.querySelector('#plt-hamburger-bar > button');
+  const bar = document.getElementById('plt-hamburger-bar') || (menuBtn && menuBtn.parentElement);
   const mainDrop = document.getElementById('plt-dropdown-menu') || document.getElementById('m');
   
   document.querySelectorAll('button, div').forEach(el => {
     if(el.closest('#plt-right-controls')) return;
     const t = el.textContent.replace(/\s+/g, ' ').trim();
-    if((t === '🌐 FR ▾' | t === 'FR ▾') && el.children.length <= 2) el.style.display = 'none';
+    if((t === '🌐 FR ▾' || t === 'FR ▾') && el.children.length <= 2) el.style.display = 'none';
   });
   if(bar && menuBtn && !document.getElementById('plt-right-controls')){
     const controls = document.createElement('div');
     controls.id = 'plt-right-controls';
-    const cur = location.pathname.split('/').pop() | 'index-fr.html';
+    const cur = location.pathname.split('/').pop() || 'index-fr.html';
     const base = cur.replace(/-fr(?:\.html)?$/, '');
     const es = cur.replace('-fr.html', '-es.html');
     const langWrap = document.createElement('div');
@@ -219,15 +219,15 @@ document.addEventListener('click', function(){
 <script id="plt-unified-5lang-final">
 (function(){
   function runUnifiedLang(){
-    var path = location.pathname.split('/').pop() | 'index.html';
-    var base = (location.pathname.split('/').pop() | 'index').replace(/-(es|fr|de)(?:\.html)?$/, '').replace(/\.html$/, '') | 'index';
+    var path = location.pathname.split('/').pop() || 'index.html';
+    var base = (location.pathname.split('/').pop() || 'index').replace(/-(es|fr|de)(?:\.html)?$/, '').replace(/\.html$/, '') || 'index';
     var mLang = location.pathname.match(/-(es|fr|de)(?:\.html)?$/); var cur = mLang ? mLang[1] : (localStorage.getItem('plt_lang') === 'it' ? 'it' : 'en');
     if (path.indexOf('-de.html') !== -1) cur = 'de';
     else if (path.indexOf('-fr.html') !== -1) cur = 'fr';
     else if (path.indexOf('-es.html') !== -1) cur = 'es';
     else if (localStorage.getItem('plt_lang') === 'it') cur = 'it';
 
-    if (cur === 'es' | cur === 'fr' | cur === 'de') {
+    if (cur === 'es' || cur === 'fr' || cur === 'de') {
       localStorage.setItem('plt_lang', 'en');
     } else {
       if (typeof switchLang === 'function') try { switchLang(cur); } catch(e){}

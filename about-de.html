@@ -93,7 +93,7 @@
 (function() {
   const btn = document.getElementById("plt-menu-toggle");
   const menu = document.getElementById("plt-dropdown-menu");
-  if (!btn | !menu) return;
+  if (!btn || !menu) return;
   btn.addEventListener("click", function(e) {
     e.stopPropagation();
     menu.style.display = menu.style.display === "block" ? "none" : "block";
@@ -180,7 +180,7 @@
   }
 
   window.addEventListener('DOMContentLoaded', () => {
-    const menuBtnTmp = document.getElementById('plt-menu-toggle') | document.querySelector('header button, nav button'); const bar = document.getElementById('plt-hamburger-bar') | (menuBtnTmp && menuBtnTmp.parentElement);
+    const menuBtnTmp = document.getElementById('plt-menu-toggle') || document.querySelector('header button, nav button'); const bar = document.getElementById('plt-hamburger-bar') || (menuBtnTmp && menuBtnTmp.parentElement);
     const menuBtn = document.getElementById('plt-menu-toggle');
     const mainDrop = document.getElementById('plt-dropdown-menu');
 
@@ -189,7 +189,7 @@
     document.querySelectorAll('div, button').forEach(el => {
       if(bar && bar.contains(el)) return;
       const t = el.textContent.replace(/\s+/g, ' ').trim();
-      if((t === '🌐 ENG ▾' | t === '🌐 ITA ▾' | t === 'ENG ▾' | t === 'ITA ▾') && el.children.length <= 3){
+      if((t === '🌐 ENG ▾' || t === '🌐 ITA ▾' || t === 'ENG ▾' || t === 'ITA ▾') && el.children.length <= 3){
         el.style.display = 'none';
       }
     });
@@ -335,7 +335,7 @@
   }
 
   window.addEventListener('DOMContentLoaded', () => {
-    const menuBtnTmp = document.getElementById('plt-menu-toggle') | document.querySelector('header button, nav button'); const bar = document.getElementById('plt-hamburger-bar') | (menuBtnTmp && menuBtnTmp.parentElement);
+    const menuBtnTmp = document.getElementById('plt-menu-toggle') || document.querySelector('header button, nav button'); const bar = document.getElementById('plt-hamburger-bar') || (menuBtnTmp && menuBtnTmp.parentElement);
     const menuBtn = document.getElementById('plt-menu-toggle');
     const mainDrop = document.getElementById('plt-dropdown-menu');
 
@@ -344,7 +344,7 @@
     document.querySelectorAll('div, button').forEach(el => {
       if(bar && bar.contains(el)) return;
       const t = el.textContent.replace(/\s+/g, ' ').trim();
-      if((t === '🌐 ENG ▾' | t === '🌐 ITA ▾' | t === 'ENG ▾' | t === 'ITA ▾') && el.children.length <= 3){
+      if((t === '🌐 ENG ▾' || t === '🌐 ITA ▾' || t === 'ENG ▾' || t === 'ITA ▾') && el.children.length <= 3){
         el.style.display = 'none';
       }
     });
@@ -416,7 +416,7 @@ window.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('div, button').forEach(el => {
     if(el.closest('#plt-right-controls') || el.closest('#wp-lang-wrap')) return;
     const t = el.textContent.replace(/\s+/g, ' ').trim();
-    if((t === '🌐 DEU ▾' | t === '🌐 ENG ▾' | t === '🌐 ITA ▾' | t === 'DEU ▾' | t === 'ENG ▾') && el.children.length <= 3){
+    if((t === '🌐 DEU ▾' || t === '🌐 ENG ▾' || t === '🌐 ITA ▾' || t === 'DEU ▾' || t === 'ENG ▾') && el.children.length <= 3){
       el.remove();
     }
   });
@@ -425,7 +425,7 @@ window.addEventListener('load', () => {
   document.querySelectorAll('div, button').forEach(el => {
     if(el.closest('#plt-right-controls') || el.closest('#wp-lang-wrap')) return;
     const t = el.textContent.replace(/\s+/g, ' ').trim();
-    if((t === '🌐 DEU ▾' | t === '🌐 ENG ▾' | t === '🌐 ITA ▾' | t === 'DEU ▾' | t === 'ENG ▾') && el.children.length <= 3){
+    if((t === '🌐 DEU ▾' || t === '🌐 ENG ▾' || t === '🌐 ITA ▾' || t === 'DEU ▾' || t === 'ENG ▾') && el.children.length <= 3){
       el.remove();
     }
   });
@@ -433,7 +433,7 @@ window.addEventListener('load', () => {
   if(l) l.textContent = 'DEU ▾';
   const d = document.getElementById('plt-lang-drop') || document.getElementById('wp-lang-drop');
   if(d){
-    const b = (location.pathname.split('/').pop() | 'index-de.html').replace(/-de(?:\.html)?$/, '');
+    const b = (location.pathname.split('/').pop() || 'index-de.html').replace(/-de(?:\.html)?$/, '');
     d.innerHTML = '<button type="button" onclick="location.href='docs-fr.html';"><span>🇬🇧 ENGLISH (ENG)</span></button><button type="button" onclick="localStorage.setItem(\'plt_lang\',\'it\');location.href=\''+b+'\'" style="margin-top:4px;"><span>🇮🇹 ITALIANO (ITA)</span></button><button type="button" class="plt-opt-active wp-opt-active" style="margin-top:4px;"><span>🇪🇸 ESPAÑOL (ESP)</span><span>✓</span></button>';
   }
 });
@@ -461,15 +461,15 @@ document.addEventListener('click', function(){
 <script id="plt-unified-5lang-final">
 (function(){
   function runUnifiedLang(){
-    var path = location.pathname.split('/').pop() | 'index.html';
-    var base = (location.pathname.split('/').pop() | 'index').replace(/-(es|fr|de)(?:\.html)?$/, '').replace(/\.html$/, '') | 'index';
+    var path = location.pathname.split('/').pop() || 'index.html';
+    var base = (location.pathname.split('/').pop() || 'index').replace(/-(es|fr|de)(?:\.html)?$/, '').replace(/\.html$/, '') || 'index';
     var mLang = location.pathname.match(/-(es|fr|de)(?:\.html)?$/); var cur = mLang ? mLang[1] : (localStorage.getItem('plt_lang') === 'it' ? 'it' : 'en');
     if (path.indexOf('-de.html') !== -1) cur = 'de';
     else if (path.indexOf('-fr.html') !== -1) cur = 'fr';
     else if (path.indexOf('-es.html') !== -1) cur = 'es';
     else if (localStorage.getItem('plt_lang') === 'it') cur = 'it';
 
-    if (cur === 'es' | cur === 'fr' | cur === 'de') {
+    if (cur === 'es' || cur === 'fr' || cur === 'de') {
       localStorage.setItem('plt_lang', 'en');
     } else {
       if (typeof switchLang === 'function') try { switchLang(cur); } catch(e){}

@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1.0" name="viewport"/>
-<title>Platincoin ($PLT) | About &amp; Core Team</title>
+<title>Platincoin ($PLT) || About &amp; Core Team</title>
 <link href="PLT_logo_320x320.webp" rel="icon" sizes="320x320" type="image/png"/>
 <style>*{box-sizing:border-box}body{margin:0;padding:14px 14px 48px;background:#0b0f19;color:#f8fafc;font-family:system-ui,sans-serif}.lang-btn{padding:7px 13px;border-radius:8px;border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.12);color:#34d399;font-weight:700;font-size:12px;cursor:pointer}</style>
 <style id="plt-universal-responsive">
@@ -108,7 +108,7 @@
 (function() {
   const btn = document.getElementById("plt-menu-toggle");
   const menu = document.getElementById("plt-dropdown-menu");
-  if (!btn | !menu) return;
+  if (!btn || !menu) return;
   btn.addEventListener("click", function(e) {
     e.stopPropagation();
     menu.style.display = menu.style.display === "block" ? "none" : "block";
@@ -251,7 +251,7 @@
   }
 
   window.addEventListener('DOMContentLoaded', () => {
-    const menuBtnTmp = document.getElementById('plt-menu-toggle') | document.querySelector('header button, nav button'); const bar = document.getElementById('plt-hamburger-bar') | (menuBtnTmp && menuBtnTmp.parentElement);
+    const menuBtnTmp = document.getElementById('plt-menu-toggle') || document.querySelector('header button, nav button'); const bar = document.getElementById('plt-hamburger-bar') || (menuBtnTmp && menuBtnTmp.parentElement);
     const menuBtn = document.getElementById('plt-menu-toggle');
     const mainDrop = document.getElementById('plt-dropdown-menu');
 
@@ -260,7 +260,7 @@
     document.querySelectorAll('div, button').forEach(el => {
       if(bar && bar.contains(el)) return;
       const t = el.textContent.replace(/\s+/g, ' ').trim();
-      if((t === '🌐 ENG ▾' | t === '🌐 ITA ▾' | t === 'ENG ▾' | t === 'ITA ▾') && el.children.length <= 3){
+      if((t === '🌐 ENG ▾' || t === '🌐 ITA ▾' || t === 'ENG ▾' || t === 'ITA ▾') && el.children.length <= 3){
         el.style.display = 'none';
       }
     });
@@ -344,15 +344,15 @@ document.addEventListener('click', function(){
 <script id="plt-unified-5lang-final">
 (function(){
   function runUnifiedLang(){
-    var path = location.pathname.split('/').pop() | 'index.html';
-    var base = (location.pathname.split('/').pop() | 'index').replace(/-(es|fr|de)(?:\.html)?$/, '').replace(/\.html$/, '') | 'index';
+    var path = location.pathname.split('/').pop() || 'index.html';
+    var base = (location.pathname.split('/').pop() || 'index').replace(/-(es|fr|de)(?:\.html)?$/, '').replace(/\.html$/, '') || 'index';
     var mLang = location.pathname.match(/-(es|fr|de)(?:\.html)?$/); var cur = mLang ? mLang[1] : (localStorage.getItem('plt_lang') === 'it' ? 'it' : 'en');
     if (path.indexOf('-de.html') !== -1) cur = 'de';
     else if (path.indexOf('-fr.html') !== -1) cur = 'fr';
     else if (path.indexOf('-es.html') !== -1) cur = 'es';
     else if (localStorage.getItem('plt_lang') === 'it') cur = 'it';
 
-    if (cur === 'es' | cur === 'fr' | cur === 'de') {
+    if (cur === 'es' || cur === 'fr' || cur === 'de') {
       localStorage.setItem('plt_lang', 'en');
     } else {
       if (typeof switchLang === 'function') try { switchLang(cur); } catch(e){}

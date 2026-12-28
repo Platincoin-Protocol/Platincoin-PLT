@@ -5,7 +5,7 @@
 <script>(function(){var orig=window.alert;window.alert=function(m){var msg=String(m||"").toLowerCase();if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)&&(msg.includes("web3")||msg.includes("metamask")||msg.includes("wallet"))){var d="platincoin-protocol.github.io"+String.fromCharCode(47)+"Platincoin-PLT";var c=prompt("Scegli wallet (1, 2 o 3):\n1 = MetaMask\n2 = Trust Wallet\n3 = Phantom","1");if(!c)return;c=c.trim();if(c==="2"){window.location.href="https:"+String.fromCharCode(47,47)+"://trustwallet.com"+String.fromCharCode(47)+"open_url?coin_id=20000714&url=https:"+String.fromCharCode(47,47)+d;}else if(c==="3"){var t=encodeURIComponent("https:"+String.fromCharCode(47,47)+d);window.location.href="https:"+String.fromCharCode(47,47)+"phantom.app"+String.fromCharCode(47)+"ul"+String.fromCharCode(47)+"browse"+String.fromCharCode(47)+t+"?ref="+t;}else{window.location.href="https:"+String.fromCharCode(47,47)+"metamask.app.link"+String.fromCharCode(47)+"dapp"+String.fromCharCode(47)+d;}return;}return orig.apply(this,arguments);};})();</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Platincoin (PLT) | Portail officiel</title>
+<title>Platincoin (PLT) || Portail officiel</title>
 <style>
         :root {            
             --bg-main: #0b0f19;
@@ -237,7 +237,7 @@
       "@type": "WebSite",
       "@id": "https://platincoin-plt.org/#website",
       "url": "https://platincoin-plt.org/",
-      "name": "Platincoin (PLT) | Official Portal",
+      "name": "Platincoin (PLT) || Official Portal",
       "publisher": {
         "@id": "https://platincoin-plt.org/#organization"
       }
