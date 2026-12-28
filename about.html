@@ -251,7 +251,7 @@
   }
 
   window.addEventListener('DOMContentLoaded', () => {
-    const menuBtnTmp = document.getElementById('plt-menu-toggle') || document.querySelector('header button, nav button'); const bar = document.getElementById('plt-hamburger-bar') || (menuBtnTmp && menuBtnTmp.parentElement);
+    const menuBtnTmp = document.getElementById('plt-menu-toggle') | document.querySelector('header button, nav button'); const bar = document.getElementById('plt-hamburger-bar') | (menuBtnTmp && menuBtnTmp.parentElement);
     const menuBtn = document.getElementById('plt-menu-toggle');
     const mainDrop = document.getElementById('plt-dropdown-menu');
 
@@ -276,9 +276,6 @@
         '<div id="plt-lang-drop" style="display:none;">' +
           '<button type="button" data-lang="en"><span>🇬🇧 ENGLISH (ENG)</span><span class="plt-chk"></span></button>' +
           '<button type="button" data-lang="it" style="margin-top:4px;"><span>🇮🇹 ITALIANO (ITA)</span><span class="plt-chk"></span></button>' +
-          '<button type="button" data-lang="de" onclick="location.href=\'about-de.html\';" style="margin-top:4px;"><span>🇩🇪 DEUTSCH (DEU)</span><span class="plt-chk"></span></button>' +
-          '<button type="button" data-lang="es" onclick="location.href=\'about-es.html\';" style="margin-top:4px;"><span>🇪🇸 ESPAÑOL (ESP)</span><span class="plt-chk"></span></button>' +
-          '<button type="button" data-lang="fr" onclick="location.href=\'about-fr.html\';" style="margin-top:4px;"><span>🇫🇷 FRANÇAIS (FRA)</span><span class="plt-chk"></span></button>' +
         '</div>';
 
       bar.insertBefore(controls, menuBtn);
