@@ -371,10 +371,10 @@ document.addEventListener('click', function(){
       { code: 'de', text: '🇩🇪 DEUTSCH (DEU)', href: base + '-de.html', ls: 'en' }
     ];
 
-    var lbl = document.getElementById('plt-lang-label') | document.getElementById('wp-lang-label');
+    var lbl = document.getElementById('plt-lang-label') || document.getElementById('wp-lang-label');
     if (lbl) lbl.textContent = labels[cur];
 
-    var drop = document.getElementById('plt-lang-drop') | document.getElementById('wp-lang-drop');
+    var drop = document.getElementById('plt-lang-drop') || document.getElementById('wp-lang-drop');
     if (drop) {
       drop.innerHTML = '';
       langs.forEach(function(item, idx){

@@ -429,9 +429,9 @@ window.addEventListener('load', () => {
       el.remove();
     }
   });
-  const l = document.getElementById('plt-lang-label') | document.getElementById('wp-lang-label');
+  const l = document.getElementById('plt-lang-label') || document.getElementById('wp-lang-label');
   if(l) l.textContent = 'DEU ▾';
-  const d = document.getElementById('plt-lang-drop') | document.getElementById('wp-lang-drop');
+  const d = document.getElementById('plt-lang-drop') || document.getElementById('wp-lang-drop');
   if(d){
     const b = (location.pathname.split('/').pop() | 'index-de.html').replace(/-de(?:\.html)?$/, '');
     d.innerHTML = '<button type="button" onclick="location.href='docs-fr.html';"><span>🇬🇧 ENGLISH (ENG)</span></button><button type="button" onclick="localStorage.setItem(\'plt_lang\',\'it\');location.href=\''+b+'\'" style="margin-top:4px;"><span>🇮🇹 ITALIANO (ITA)</span></button><button type="button" class="plt-opt-active wp-opt-active" style="margin-top:4px;"><span>🇪🇸 ESPAÑOL (ESP)</span><span>✓</span></button>';
@@ -488,10 +488,10 @@ document.addEventListener('click', function(){
       { code: 'de', text: '🇩🇪 DEUTSCH (DEU)', href: base + '-de.html', ls: 'en' }
     ];
 
-    var lbl = document.getElementById('plt-lang-label') | document.getElementById('wp-lang-label');
+    var lbl = document.getElementById('plt-lang-label') || document.getElementById('wp-lang-label');
     if (lbl) lbl.textContent = labels[cur];
 
-    var drop = document.getElementById('plt-lang-drop') | document.getElementById('wp-lang-drop');
+    var drop = document.getElementById('plt-lang-drop') || document.getElementById('wp-lang-drop');
     if (drop) {
       drop.innerHTML = '';
       langs.forEach(function(item, idx){
