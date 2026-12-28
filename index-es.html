@@ -353,7 +353,7 @@
    (Centrale)
    PLT
 <!-- Gas Tracker Bilingue -->
-<span class="lang-en" style="color: #ffffff; margin-left: 15px;">• Gas: <span id="banner-gas-en" style="color: #00ffcc;">3 gwei</span></span>
+<span class="lang-en" style="color: #ffffff; margin-left: 15px;">• Gas: <span id="banner-gas-en" style="color: #00ffcc;">0.05 Gwei</span></span>
 
 </div>
 <div class="container">
@@ -525,7 +525,7 @@
         for(let i=0;i<=4;i++){
           const val=min+(max-min)*(i/4),y=yOf(val).toFixed(1);
           s+='<line x1="'+pL+'" y1="'+y+'" x2="'+(W-pR)+'" y2="'+y+'" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>';
-          s+='<text x="'+(W-pR+6)+'" y="'+(Number(y)+4)+'" fill="#64748b" font-size="10" font-family="monospace">$'+val.toFixed(5)+'</text>';
+          s+='<text x="'+(W-pR+6)+'" y="'+(Number(y)+4)+'" fill="#64748b" font-size="10" font-family="monospace">$'+val.toFixed(6)+'</text>';
         }
         let dLine="",dArea="";
         pts.forEach((pt,i)=>{
@@ -687,7 +687,7 @@
 <button id="plt-add-wallet-btn" style="padding:8px 14px;border-radius:10px;border:1px solid rgba(234,179,8,0.45);background:rgba(234,179,8,0.12);color:#fde047;font-size:12px;font-weight:700;cursor:pointer;" type="button">🦊 <span class="lang-en">Agregar $PLT a la billetera</span></button>
 </nav>
 <script>
-    fetch("https://geckoterminal.com").then(r=>r.json()).then(x=>{const a=x&&x.data&&x.data.attributes;if(!a)return;if(a.base_token_price_usd)document.getElementById("tk-live-price").textContent="$"+Number(a.base_token_price_usd).toFixed(5);if(document.getElementById("top-live-price"))document.getElementById("top-live-price").textContent="$"+Number(a.base_token_price_usd).toFixed(5);if(a.price_change_percentage&&a.price_change_percentage.h24){const c=Number(a.price_change_percentage.h24),e=document.getElementById("tk-live-change");e.textContent=(c>=0?"+":"")+c.toFixed(2)+"% (24h)";e.style.color=c>=0?"#34d399":"#f87171";}if(a.reserve_in_usd)document.getElementById("tk-live-liq").textContent="$"+Number(a.reserve_in_usd).toFixed(2);if(a.volume_usd&&a.volume_usd.h24)document.getElementById("tk-live-vol").textContent="$"+Number(a.volume_usd.h24).toFixed(2);}).catch(()=>{});
+    fetch("https://geckoterminal.com").then(r=>r.json()).then(x=>{const a=x&&x.data&&x.data.attributes;if(!a)return;if(a.base_token_price_usd)document.getElementById("tk-live-price").textContent="$"+Number(a.base_token_price_usd).toFixed(6);if(document.getElementById("top-live-price"))document.getElementById("top-live-price").textContent="$"+Number(a.base_token_price_usd).toFixed(6);if(a.price_change_percentage&&a.price_change_percentage.h24){const c=Number(a.price_change_percentage.h24),e=document.getElementById("tk-live-change");e.textContent=(c>=0?"+":"")+c.toFixed(2)+"% (24h)";e.style.color=c>=0?"#34d399":"#f87171";}if(a.reserve_in_usd)document.getElementById("tk-live-liq").textContent="$"+Number(a.reserve_in_usd).toFixed(2);if(a.volume_usd&&a.volume_usd.h24)document.getElementById("tk-live-vol").textContent="$"+Number(a.volume_usd.h24).toFixed(2);}).catch(()=>{});
   </script>
 </section>
 <!-- ROADMAP & ON-CHAIN MILESTONES SECTION -->
@@ -1288,7 +1288,7 @@ async function addTokenToWallet() {
   function applyPrice(p){
     if (!p || isNaN(p) || p <= 0) return;
     window.__PLT_PRICE_NUM = p;
-    window.__PLT_PRICE_STR = "$" + p.toFixed(5);
+    window.__PLT_PRICE_STR = "$" + p.toFixed(6);
     document.querySelectorAll(".plt-live-val, #tk-live-price, #top-live-price, #plt-tr-price").forEach(el => {
       el.textContent = window.__PLT_PRICE_STR;
     });
